@@ -1,4 +1,4 @@
-# Removed Subdomains Report (15,091 total)
+# Removed Subdomains Report (15,095 total)
 # Format: [Parent Domain] -> Removed Subdomains
 
 [00254ab6322fb418ceb2495152f81bcc5259a917.com] (1 removed)
@@ -3344,6 +3344,9 @@
 [adelivery.se] (1 removed)
   - cdn.adelivery.se
 
+[adeptmind.ai] (1 removed)
+  - raven.adeptmind.ai
+
 [adflores.com] (4 removed)
   - filter.adflores.com
   - login.adflores.com
@@ -3849,7 +3852,7 @@
 [aieic.com] (1 removed)
   - track.aieic.com
 
-[aimatch.com] (24 removed)
+[aimatch.com] (23 removed)
   - apl-ia.aimatch.com
   - bclays-ads.aimatch.com
   - cent-ia.aimatch.com
@@ -3871,7 +3874,6 @@
   - tngcimoneeu-ia.aimatch.com
   - tngcipegeup-ia.aimatch.com
   - tngcitopeup-ia.aimatch.com
-  - tngciveneup-ads.aimatch.com
   - tnggobvaeu-ia.aimatch.com
   - vlm-ads.aimatch.com
 
@@ -4951,7 +4953,7 @@
 [cdert34.com] (1 removed)
   - www.cdert34.com
 
-[cdn.optimizely.com] (1086 removed)
+[cdn.optimizely.com] (1087 removed)
   - a10083930701.cdn.optimizely.com
   - a1010542634.cdn.optimizely.com
   - a10135402646.cdn.optimizely.com
@@ -5917,6 +5919,7 @@
   - a6076186451771392.cdn.optimizely.com
   - a6084697625722880.cdn.optimizely.com
   - a6089398316433408.cdn.optimizely.com
+  - a6089691502477312.cdn.optimizely.com
   - a6109914616037376.cdn.optimizely.com
   - a61135178.cdn.optimizely.com
   - a6131884851.cdn.optimizely.com
@@ -6308,7 +6311,9 @@
   - recs-api.conde.digital
   - tagging.conde.digital
 
-[connatix.com] (6 removed)
+[connatix.com] (8 removed)
+  - adexchange.connatix.com
+  - adserver.connatix.com
   - assets.connatix.com
   - ck.connatix.com
   - cks.connatix.com
@@ -6480,6 +6485,9 @@
 
 [daraz.com] (1 removed)
   - net.daraz.com
+
+[darkandlight.ru] (1 removed)
+  - www.darkandlight.ru
 
 [darley.co.uk] (1 removed)
   - www.darley.co.uk
@@ -7193,6 +7201,9 @@
   - taj1.ebis.ne.jp
   - taj2.ebis.ne.jp
 
+[ebonyhour.com] (1 removed)
+  - mil.ebonyhour.com
+
 [eczyl.com] (1 removed)
   - trck.eczyl.com
 
@@ -7724,6 +7735,9 @@
 [fischerfashion.com] (1 removed)
   - www.fischerfashion.com
 
+[fitgirlrepacks.org] (1 removed)
+  - www.fitgirlrepacks.org
+
 [fknmxv7zenzxhy4kpgqj.cyou] (1 removed)
   - gqoz.fknmxv7zenzxhy4kpgqj.cyou
 
@@ -7865,7 +7879,7 @@
 [fvluyczy4t2mtloqblry.cyou] (1 removed)
   - eeby8ge5n69.fvluyczy4t2mtloqblry.cyou
 
-[fwmrm.net] (128 removed)
+[fwmrm.net] (129 removed)
   - 1b656c.v.fwmrm.net
   - 1f2e7.v.fwmrm.net
   - 2356e.v.fwmrm.net
@@ -7965,6 +7979,7 @@
   - 82f63.v.fwmrm.net
   - 831fa.v.fwmrm.net
   - 8330c.v.fwmrm.net
+  - 83346.v.fwmrm.net
   - 83874.v.fwmrm.net
   - 83925.v.fwmrm.net
   - 839b5.v.fwmrm.net
@@ -8030,6 +8045,9 @@
 
 [g8f4zc4jqfitu4uzib8vbrtzh.cyou] (1 removed)
   - 6g8q73f.g8f4zc4jqfitu4uzib8vbrtzh.cyou
+
+[gamesprite.me] (1 removed)
+  - poster.gamesprite.me
 
 [gamma.be.data.adobedc.net] (1 removed)
   - email.gamma.be.data.adobedc.net
@@ -8303,9 +8321,6 @@
 [gogukypynijoxy.com] (1 removed)
   - jssdk.gogukypynijoxy.com
 
-[google1308.com] (1 removed)
-  - www.google1308.com
-
 [googleadservices.com] (6 removed)
   - afs.googleadservices.com
   - pagead2.googleadservices.com
@@ -8313,6 +8328,9 @@
   - partner46.googleadservices.com
   - partnerssl.googleadservices.com
   - privacysandbox.googleadservices.com
+
+[googlie.vip] (1 removed)
+  - analytics.googlie.vip
 
 [goonyzingara.com] (1 removed)
   - af.goonyzingara.com
@@ -8733,15 +8751,15 @@
 [hansvanderwerf.nl] (1 removed)
   - www.hansvanderwerf.nl
 
-[hao.360.cn] (1 removed)
-  - click.stat.hao.360.cn
-
 [happyyong.com] (1 removed)
   - www.happyyong.com
 
 [hartnessintl.com] (2 removed)
   - go.hartnessintl.com
   - www.hartnessintl.com
+
+[hashvault.pro] (1 removed)
+  - pool.hashvault.pro
 
 [hautboyhellen.com] (1 removed)
   - iv.hautboyhellen.com
@@ -9676,7 +9694,7 @@
 [marketing.linguamatics.com] (1 removed)
   - www.marketing.linguamatics.com
 
-[marketo.com] (69 removed)
+[marketo.com] (68 removed)
   - abrtp1-cdn.marketo.com
   - abrtp1.marketo.com
   - app-ab03.marketo.com
@@ -9692,7 +9710,6 @@
   - app-ab28.marketo.com
   - app-ab30.marketo.com
   - app-ab31.marketo.com
-  - app-aba.marketo.com
   - app-abc.marketo.com
   - app-abm.marketo.com
   - app-lon03.marketo.com
@@ -9700,7 +9717,6 @@
   - app-lon08.marketo.com
   - app-sj01.marketo.com
   - app-sj02.marketo.com
-  - app-sj05.marketo.com
   - app-sj06.marketo.com
   - app-sj07.marketo.com
   - app-sj14.marketo.com
@@ -9710,6 +9726,7 @@
   - app-sj25.marketo.com
   - app-sj28.marketo.com
   - app-sjh.marketo.com
+  - app-sji.marketo.com
   - app-sjl.marketo.com
   - app-sjn.marketo.com
   - app-sjo.marketo.com
@@ -10545,7 +10562,7 @@
   - api.omnilocal.ai
   - static.omnilocal.ai
 
-[omtrdc.net] (5921 removed)
+[omtrdc.net] (5915 removed)
   - 1005freshradio.ca.ssl.sc.omtrdc.net
   - 1011bigfm.com.ssl.sc.omtrdc.net
   - 1019rock.ca.ssl.sc.omtrdc.net
@@ -10736,6 +10753,7 @@
   - agra-net.com.ssl.sc.omtrdc.net
   - aia.com.d1.sc.omtrdc.net
   - aia.com.ssl.d1.sc.omtrdc.net
+  - aiagroup.sc.omtrdc.net
   - aicpa.sc.omtrdc.net
   - airandgo.fr.ssl.sc.omtrdc.net
   - airasia.com.d1.sc.omtrdc.net
@@ -12081,7 +12099,6 @@
   - desmoinesregister.com.sc.omtrdc.net
   - desmoinesregister.com.ssl.d1.sc.omtrdc.net
   - detroitnews.com.ssl.sc.omtrdc.net
-  - deutschebahn.sc.omtrdc.net
   - deutschlandsim.de.ssl.sc.omtrdc.net
   - dev.cjmadobe.com.ssl.sc.omtrdc.net
   - devconnections.com.ssl.sc.omtrdc.net
@@ -12239,7 +12256,6 @@
   - dufryinternationalag.tt.omtrdc.net
   - duluthtrading.com.ssl.d2.sc.omtrdc.net
   - duluthtrading.tt.omtrdc.net
-  - dupont.d2.sc.omtrdc.net
   - dvag.sc.omtrdc.net
   - dvag.tt.omtrdc.net
   - dyson.com.sc.omtrdc.net
@@ -12380,7 +12396,6 @@
   - equipmentwatch.com.ssl.sc.omtrdc.net
   - equitable.com.ssl.sc.omtrdc.net
   - ergoag.d3.sc.omtrdc.net
-  - ergode.tt.omtrdc.net
   - erivedge.com.sc.omtrdc.net
   - erivedge.com.ssl.sc.omtrdc.net
   - ernestjones.co.uk.ssl.sc.omtrdc.net
@@ -12916,7 +12931,6 @@
   - grundfos.com.ssl.sc.omtrdc.net
   - grundfosrt.sc.omtrdc.net
   - grupobbvaperu.tt.omtrdc.net
-  - grupomonge.tt.omtrdc.net
   - gruposantander.sc.omtrdc.net
   - gsbank.com.ssl.sc.omtrdc.net
   - gsdm.tt.omtrdc.net
@@ -13437,7 +13451,6 @@
   - jwpepper.com.ssl.d1.sc.omtrdc.net
   - kadcyla.com.sc.omtrdc.net
   - kadcyla.com.ssl.sc.omtrdc.net
-  - kaercher.tt.omtrdc.net
   - kaiser.tt.omtrdc.net
   - kakakucom.sc.omtrdc.net
   - kakakucom.tt.omtrdc.net
@@ -15142,8 +15155,6 @@
   - se.ssl.d3.sc.omtrdc.net
   - seabourn.com.sc.omtrdc.net
   - seabourn.com.ssl.sc.omtrdc.net
-  - seagate.sc.omtrdc.net
-  - seagate.tt.omtrdc.net
   - searchautoparts.com.ssl.sc.omtrdc.net
   - searchdiscovery.com.ssl.sc.omtrdc.net
   - sears.com.d1.sc.omtrdc.net
@@ -16557,6 +16568,10 @@
 [ottera.tv] (1 removed)
   - api-ott-adnet-oan.ottera.tv
 
+[ourdream.ai] (2 removed)
+  - clk.ourdream.ai
+  - core.ourdream.ai
+
 [outonixan.com] (1 removed)
   - www.outonixan.com
 
@@ -16795,6 +16810,9 @@
 [piwik.zici.fr] (1 removed)
   - www.piwik.zici.fr
 
+[pixels.ai] (1 removed)
+  - analytics.pixels.ai
+
 [planetbrace.com] (1 removed)
   - www.planetbrace.com
 
@@ -16957,9 +16975,6 @@
 
 [publisher1st.com] (1 removed)
   - prebid-cache.publisher1st.com
-
-[punchonsol.top] (1 removed)
-  - www.punchonsol.top
 
 [punishtube.com] (1 removed)
   - www.punishtube.com
@@ -18492,9 +18507,6 @@
   - d.thanksearch.com
   - e.thanksearch.com
 
-[thedarkweblinks.com] (1 removed)
-  - www.thedarkweblinks.com
-
 [theexgirlfriends.com] (1 removed)
   - www.theexgirlfriends.com
 
@@ -18640,6 +18652,9 @@
 
 [tradewinning.com] (1 removed)
   - www.tradewinning.com
+
+[traffective.cloud] (1 removed)
+  - stats.traffective.cloud
 
 [traffic4u.com] (1 removed)
   - www.traffic4u.com
@@ -18852,7 +18867,7 @@
 [ur5tyhny69q53nntcz.cyou] (1 removed)
   - 8nqp2.ur5tyhny69q53nntcz.cyou
 
-[urbanairship.com] (53 removed)
+[urbanairship.com] (54 removed)
   - c00001-dl.urbanairship.com
   - c00028-dl.urbanairship.com
   - c00029-dl.urbanairship.com
@@ -18904,6 +18919,7 @@
   - go.urbanairship.com
   - remote-data.urbanairship.com
   - sbux-dl.urbanairship.com
+  - sky-dl.urbanairship.com
   - web-push-api.urbanairship.com
   - web-sdk.urbanairship.com
 
