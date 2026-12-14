@@ -1,4 +1,4 @@
-# Removed Subdomains Report (15,095 total)
+# Removed Subdomains Report (15,076 total)
 # Format: [Parent Domain] -> Removed Subdomains
 
 [00254ab6322fb418ceb2495152f81bcc5259a917.com] (1 removed)
@@ -133,7 +133,7 @@
 [2lyikhpb5bigj64nj7.cyou] (1 removed)
   - 5l4f8bq.2lyikhpb5bigj64nj7.cyou
 
-[2o7.net] (1070 removed)
+[2o7.net] (1072 removed)
   - 032lexusdealers.112.2o7.net
   - 1-2-fly.com.102.122.2o7.net
   - 102.112.2o7.net
@@ -232,6 +232,7 @@
   - avivafreurofilproduction.112.2o7.net
   - avnet.com.102.122.2o7.net
   - azulcargo.112.2o7.net
+  - babycentercom.112.2o7.net
   - bancoaztprestaprendaprod.112.2o7.net
   - bancobradescoportalprod.112.2o7.net
   - baseballsavings.com.102.122.2o7.net
@@ -1148,6 +1149,7 @@
   - vmlnavycomprod.112.2o7.net
   - vmn.112.2o7.net
   - vodafone.com.102.122.2o7.net
+  - vodafoneit.112.2o7.net
   - volkswagen.122.2o7.net
   - volvogroupvctrucks.112.2o7.net
   - vrbo.com.102.122.2o7.net
@@ -1369,6 +1371,9 @@
 
 [4z8b6b5uix2nz3645.cyou] (1 removed)
   - mm.4z8b6b5uix2nz3645.cyou
+
+[5101c555fc.com] (1 removed)
+  - www.5101c555fc.com
 
 [51671c458fbccb8f822b11ae192b3edc64c116f3.com] (1 removed)
   - 51671cp.51671c458fbccb8f822b11ae192b3edc64c116f3.com
@@ -4135,9 +4140,6 @@
 [analytic.kaspr.com] (1 removed)
   - cemycwww.analytic.kaspr.com
 
-[analytic.lender.ca] (1 removed)
-  - demo.analytic.lender.ca
-
 [analytic.motodesign.cz] (1 removed)
   - dev.analytic.motodesign.cz
 
@@ -4239,9 +4241,6 @@
 
 [analytics.liefercon.de] (1 removed)
   - api.analytics.liefercon.de
-
-[analytics.live-chat.com] (1 removed)
-  - bipkqwww.analytics.live-chat.com
 
 [analytics.livetiles.io] (1 removed)
   - api-euw.analytics.livetiles.io
@@ -4953,7 +4952,7 @@
 [cdert34.com] (1 removed)
   - www.cdert34.com
 
-[cdn.optimizely.com] (1087 removed)
+[cdn.optimizely.com] (1086 removed)
   - a10083930701.cdn.optimizely.com
   - a1010542634.cdn.optimizely.com
   - a10135402646.cdn.optimizely.com
@@ -5302,6 +5301,7 @@
   - a21861931614.cdn.optimizely.com
   - a21875130079.cdn.optimizely.com
   - a21882971979.cdn.optimizely.com
+  - a22013272817.cdn.optimizely.com
   - a2201792135.cdn.optimizely.com
   - a22021240096.cdn.optimizely.com
   - a22025090626.cdn.optimizely.com
@@ -5559,7 +5559,6 @@
   - a25785590076.cdn.optimizely.com
   - a25789930096.cdn.optimizely.com
   - a2584630052.cdn.optimizely.com
-  - a25852590293.cdn.optimizely.com
   - a25873760268.cdn.optimizely.com
   - a25879780104.cdn.optimizely.com
   - a25928950468.cdn.optimizely.com
@@ -5626,7 +5625,6 @@
   - a26902440486.cdn.optimizely.com
   - a26914900594.cdn.optimizely.com
   - a26919700052.cdn.optimizely.com
-  - a26926230211.cdn.optimizely.com
   - a26926740580.cdn.optimizely.com
   - a26927380722.cdn.optimizely.com
   - a26927690432.cdn.optimizely.com
@@ -6138,7 +6136,8 @@
 [clarity.unifininc.com] (1 removed)
   - url692.clarity.unifininc.com
 
-[cleverpush.com] (11 removed)
+[cleverpush.com] (12 removed)
+  - app.cleverpush.com
   - connect-email.cleverpush.com
   - developers.cleverpush.com
   - geoip-api.cleverpush.com
@@ -6485,9 +6484,6 @@
 
 [daraz.com] (1 removed)
   - net.daraz.com
-
-[darkandlight.ru] (1 removed)
-  - www.darkandlight.ru
 
 [darley.co.uk] (1 removed)
   - www.darley.co.uk
@@ -7204,6 +7200,9 @@
 [ebonyhour.com] (1 removed)
   - mil.ebonyhour.com
 
+[ecoen.org] (1 removed)
+  - www.ecoen.org
+
 [eczyl.com] (1 removed)
   - trck.eczyl.com
 
@@ -7879,7 +7878,7 @@
 [fvluyczy4t2mtloqblry.cyou] (1 removed)
   - eeby8ge5n69.fvluyczy4t2mtloqblry.cyou
 
-[fwmrm.net] (129 removed)
+[fwmrm.net] (130 removed)
   - 1b656c.v.fwmrm.net
   - 1f2e7.v.fwmrm.net
   - 2356e.v.fwmrm.net
@@ -7947,6 +7946,7 @@
   - 8284e.v.fwmrm.net
   - 8284f.v.fwmrm.net
   - 829b9.v.fwmrm.net
+  - 829c8.v.fwmrm.net
   - 829cc.v.fwmrm.net
   - 82a1c.v.fwmrm.net
   - 82a20.v.fwmrm.net
@@ -8054,6 +8054,9 @@
 
 [garageserviceoperation.com] (1 removed)
   - api.garageserviceoperation.com
+
+[gatekeeperapp.net] (1 removed)
+  - www.gatekeeperapp.net
 
 [gbl007.com] (1 removed)
   - www.gbl007.com
@@ -8204,9 +8207,6 @@
 [get.ukg.com] (1 removed)
   - www.get.ukg.com
 
-[getjethose.com] (1 removed)
-  - ss.getjethose.com
-
 [getlasso.co] (1 removed)
   - js.getlasso.co
 
@@ -8345,9 +8345,6 @@
 
 [gplate.de] (1 removed)
   - gtm.gplate.de
-
-[gradecert.org] (1 removed)
-  - www.gradecert.org
 
 [gravityadnetwork.io] (1 removed)
   - rtb2-apac.gravityadnetwork.io
@@ -8751,15 +8748,15 @@
 [hansvanderwerf.nl] (1 removed)
   - www.hansvanderwerf.nl
 
+[hao.360.cn] (1 removed)
+  - click.stat.hao.360.cn
+
 [happyyong.com] (1 removed)
   - www.happyyong.com
 
 [hartnessintl.com] (2 removed)
   - go.hartnessintl.com
   - www.hartnessintl.com
-
-[hashvault.pro] (1 removed)
-  - pool.hashvault.pro
 
 [hautboyhellen.com] (1 removed)
   - iv.hautboyhellen.com
@@ -8927,6 +8924,9 @@
 [img-taboola.com] (1 removed)
   - img.img-taboola.com
 
+[immediatementax-software.com] (1 removed)
+  - www.immediatementax-software.com
+
 [immo-news24.de] (1 removed)
   - mail.immo-news24.de
 
@@ -9093,25 +9093,6 @@
 [ironyporno.com] (1 removed)
   - bkprmw.ironyporno.com
 
-[isnssdk.com] (17 removed)
-  - dm.isnssdk.com
-  - h5.isnssdk.com
-  - hotapi-va.isnssdk.com
-  - i.isnssdk.com
-  - i16-tb.isnssdk.com
-  - ichannel.isnssdk.com
-  - imapi-sg.isnssdk.com
-  - log-mva.isnssdk.com
-  - log-tb.isnssdk.com
-  - log.isnssdk.com
-  - mon.isnssdk.com
-  - monitor.isnssdk.com
-  - open.isnssdk.com
-  - pangolin16.isnssdk.com
-  - rtlog.isnssdk.com
-  - tnc16-alisg.isnssdk.com
-  - tnc16-useast1a.isnssdk.com
-
 [isoroms.com] (1 removed)
   - gta-5-11.isoroms.com
 
@@ -9183,9 +9164,6 @@
 
 [job592.com] (1 removed)
   - ub1.job592.com
-
-[jobbio.com] (1 removed)
-  - partner-api.jobbio.com
 
 [jotterads.com] (4 removed)
   - filter.jotterads.com
@@ -9844,9 +9822,6 @@
 [me2urg7g31ej5lfc4u.cyou] (1 removed)
   - 44b.me2urg7g31ej5lfc4u.cyou
 
-[measure.ifage.ch] (1 removed)
-  - load.measure.ifage.ch
-
 [measure.recombee.com] (1 removed)
   - load.measure.recombee.com
 
@@ -10175,8 +10150,9 @@
 [n8mqz1u273he3piu.cyou] (1 removed)
   - 4.n8mqz1u273he3piu.cyou
 
-[naiadsystems.com] (1 removed)
+[naiadsystems.com] (2 removed)
   - nginxborder-server.naiadsystems.com
+  - sea1c-ls.naiadsystems.com
 
 [nakanohito.jp] (3 removed)
   - bs.nakanohito.jp
@@ -10323,6 +10299,9 @@
 
 [news.deutsche-bank.de.data.adobedc.net] (1 removed)
   - data.news.deutsche-bank.de.data.adobedc.net
+
+[news.eataly.net] (1 removed)
+  - web.news.eataly.net
 
 [news.postbank.de.data.adobedc.net] (1 removed)
   - data.news.postbank.de.data.adobedc.net
@@ -10562,7 +10541,7 @@
   - api.omnilocal.ai
   - static.omnilocal.ai
 
-[omtrdc.net] (5915 removed)
+[omtrdc.net] (5910 removed)
   - 1005freshradio.ca.ssl.sc.omtrdc.net
   - 1011bigfm.com.ssl.sc.omtrdc.net
   - 1019rock.ca.ssl.sc.omtrdc.net
@@ -10655,6 +10634,7 @@
   - abestweb.com.ssl.sc.omtrdc.net
   - abilify.com.ssl.d2.sc.omtrdc.net
   - abilifymaintena.com.ssl.d2.sc.omtrdc.net
+  - abnamro.sc.omtrdc.net
   - abnamro.tt.omtrdc.net
   - absa.tt.omtrdc.net
   - absabank.d2.sc.omtrdc.net
@@ -10743,7 +10723,6 @@
   - agentprovocateur.com.ssl.d2.sc.omtrdc.net
   - agexpert.ca.ssl.sc.omtrdc.net
   - aginsurance.be.ssl.sc.omtrdc.net
-  - aginsurance.d3.sc.omtrdc.net
   - aginsurancesa.tt.omtrdc.net
   - agl.com.au.ssl.sc.omtrdc.net
   - aglenergy.tt.omtrdc.net
@@ -11109,7 +11088,6 @@
   - baitoru.com.sc.omtrdc.net
   - baitoru.com.ssl.sc.omtrdc.net
   - bajajfinance.tt.omtrdc.net
-  - bajajfinservdirectlimited.sc.omtrdc.net
   - bakerbrothersplumbing.com.sc.omtrdc.net
   - bakerfurniture.com.ssl.sc.omtrdc.net
   - bamtech.tt.omtrdc.net
@@ -11257,8 +11235,6 @@
   - bioplanet.be.ssl.sc.omtrdc.net
   - biore.com.ssl.sc.omtrdc.net
   - birthdayinabox.com.ssl.d2.sc.omtrdc.net
-  - bisil.sc.omtrdc.net
-  - bisil.tt.omtrdc.net
   - bitbang.com.sc.omtrdc.net
   - bitbang.com.ssl.sc.omtrdc.net
   - bitdefender.sc.omtrdc.net
@@ -12034,6 +12010,7 @@
   - dalisalda.com.ssl.sc.omtrdc.net
   - dandh.com.ssl.d2.sc.omtrdc.net
   - danmurphys.com.au.ssl.sc.omtrdc.net
+  - danonesa.tt.omtrdc.net
   - danskebank.d3.sc.omtrdc.net
   - danskebank.tt.omtrdc.net
   - darden.com.ssl.sc.omtrdc.net
@@ -12351,7 +12328,6 @@
   - enablementadobe.com.ssl.sc.omtrdc.net
   - endesa.d3.sc.omtrdc.net
   - endesa.sc.omtrdc.net
-  - endesa.tt.omtrdc.net
   - endocrinologyadvisor.com.ssl.sc.omtrdc.net
   - enelglobal.d3.sc.omtrdc.net
   - enelglobal.sc.omtrdc.net
@@ -12396,6 +12372,7 @@
   - equipmentwatch.com.ssl.sc.omtrdc.net
   - equitable.com.ssl.sc.omtrdc.net
   - ergoag.d3.sc.omtrdc.net
+  - ergode.tt.omtrdc.net
   - erivedge.com.sc.omtrdc.net
   - erivedge.com.ssl.sc.omtrdc.net
   - ernestjones.co.uk.ssl.sc.omtrdc.net
@@ -12577,7 +12554,6 @@
   - fido.ca.ssl.sc.omtrdc.net
   - fifa.com.ssl.d2.sc.omtrdc.net
   - fifa.d2.sc.omtrdc.net
-  - fifa.hb-api.omtrdc.net
   - fiftyoutlet.com.ssl.sc.omtrdc.net
   - figlobal.com.ssl.sc.omtrdc.net
   - filemaker.com.sc.omtrdc.net
@@ -12931,6 +12907,7 @@
   - grundfos.com.ssl.sc.omtrdc.net
   - grundfosrt.sc.omtrdc.net
   - grupobbvaperu.tt.omtrdc.net
+  - grupomonge.tt.omtrdc.net
   - gruposantander.sc.omtrdc.net
   - gsbank.com.ssl.sc.omtrdc.net
   - gsdm.tt.omtrdc.net
@@ -13244,7 +13221,6 @@
   - infineontechnologies.tt.omtrdc.net
   - infiniti.ca.ssl.sc.omtrdc.net
   - infiniti.d3.sc.omtrdc.net
-  - infinitiheliosaam.d3.sc.omtrdc.net
   - infinitiheliosameric.tt.omtrdc.net
   - infinitiheliosamericas.d3.sc.omtrdc.net
   - infinitiheliosemea.d3.sc.omtrdc.net
@@ -13328,7 +13304,6 @@
   - iotworldtoday.com.ssl.sc.omtrdc.net
   - iowatotalcare.com.ssl.sc.omtrdc.net
   - iprodeveloper.com.ssl.sc.omtrdc.net
-  - irenmercato.tt.omtrdc.net
   - irishjobs.ie.ssl.sc.omtrdc.net
   - irl1-pool.tt.omtrdc.net
   - irvinecompanyapartments.com.sc.omtrdc.net
@@ -13468,7 +13443,6 @@
   - kasikornbankpublicco.tt.omtrdc.net
   - kasikornbankpubliccompany.sc.omtrdc.net
   - kaspersky.co.uk.ssl.sc.omtrdc.net
-  - kaspersky.d3.sc.omtrdc.net
   - kate-global.net.ssl.sc.omtrdc.net
   - kaufland.com.sc.omtrdc.net
   - kaufland.com.ssl.sc.omtrdc.net
@@ -14999,7 +14973,6 @@
   - rs-online.com.ssl.sc.omtrdc.net
   - rs.sc.omtrdc.net
   - rs.ssl.sc.omtrdc.net
-  - rscomponentsltd.d3.sc.omtrdc.net
   - rscomponentsltd.tt.omtrdc.net
   - rtl.nl.ssl.sc.omtrdc.net
   - rtldisneyfernsehengm.tt.omtrdc.net
@@ -15949,6 +15922,7 @@
   - tv2.d2.sc.omtrdc.net
   - tv2.dk.ssl.sc.omtrdc.net
   - tv2.hb-api.omtrdc.net
+  - tv2.sc.omtrdc.net
   - tv2danmark.tt.omtrdc.net
   - tvguide.com.sc.omtrdc.net
   - tvguide.com.ssl.sc.omtrdc.net
@@ -16568,10 +16542,6 @@
 [ottera.tv] (1 removed)
   - api-ott-adnet-oan.ottera.tv
 
-[ourdream.ai] (2 removed)
-  - clk.ourdream.ai
-  - core.ourdream.ai
-
 [outonixan.com] (1 removed)
   - www.outonixan.com
 
@@ -16809,9 +16779,6 @@
 
 [piwik.zici.fr] (1 removed)
   - www.piwik.zici.fr
-
-[pixels.ai] (1 removed)
-  - analytics.pixels.ai
 
 [planetbrace.com] (1 removed)
   - www.planetbrace.com
@@ -18547,6 +18514,9 @@
 [tn4xfihlp3i8r89vmr8.cyou] (1 removed)
   - jtrn.tn4xfihlp3i8r89vmr8.cyou
 
+[toniesrabattde.com] (1 removed)
+  - www.toniesrabattde.com
+
 [top-banners.com] (1 removed)
   - www.top-banners.com
 
@@ -18567,6 +18537,9 @@
 
 [touchcommerce.com] (1 removed)
   - elv3-tslogging.touchcommerce.com
+
+[towerecords.com] (1 removed)
+  - www.towerecords.com
 
 [tp2vz96fzxp47juvkl5c8v.cyou] (1 removed)
   - vp4159o5p5.tp2vz96fzxp47juvkl5c8v.cyou
@@ -19007,9 +18980,6 @@
   - aml.valuecommerce.com
   - trj.valuecommerce.com
 
-[vbtheater.com] (1 removed)
-  - www.vbtheater.com
-
 [vbvku8jzrx24fyup.cyou] (1 removed)
   - f.vbvku8jzrx24fyup.cyou
 
@@ -19256,6 +19226,11 @@
 
 [weinesprituosen.com] (1 removed)
   - www.weinesprituosen.com
+
+[weplayer.cc] (3 removed)
+  - ad.weplayer.cc
+  - bugly.weplayer.cc
+  - crosspromotion.weplayer.cc
 
 [werwzd1.com] (1 removed)
   - www.werwzd1.com
