@@ -1,4 +1,4 @@
-# Removed Subdomains Report (15,133 total)
+# Removed Subdomains Report (15,109 total)
 # Format: [Parent Domain] -> Removed Subdomains
 
 [00254ab6322fb418ceb2495152f81bcc5259a917.com] (1 removed)
@@ -1805,6 +1805,9 @@
 
 [accesstra.de] (1 removed)
   - imp.accesstra.de
+
+[accrudonage.net] (1 removed)
+  - www.accrudonage.net
 
 [activisionnews.com] (1 removed)
   - www.activisionnews.com
@@ -3848,7 +3851,7 @@
 [aieic.com] (1 removed)
   - track.aieic.com
 
-[aimatch.com] (23 removed)
+[aimatch.com] (24 removed)
   - apl-ia.aimatch.com
   - bclays-ads.aimatch.com
   - cent-ia.aimatch.com
@@ -3870,6 +3873,7 @@
   - tngcimoneeu-ia.aimatch.com
   - tngcipegeup-ia.aimatch.com
   - tngcitopeup-ia.aimatch.com
+  - tngciveneup-ads.aimatch.com
   - tnggobvaeu-ia.aimatch.com
   - vlm-ads.aimatch.com
 
@@ -3913,6 +3917,9 @@
 
 [alpenrose-mode.com] (1 removed)
   - www.alpenrose-mode.com
+
+[altarendora.shop] (1 removed)
+  - www.altarendora.shop
 
 [amazon-adsystem.com] (206 removed)
   - aax-adx.ap-southeast.3px.axp.amazon-adsystem.com
@@ -4526,6 +4533,9 @@
 [asdfg23.com] (1 removed)
   - www.asdfg23.com
 
+[asiacuan303-site.pro] (1 removed)
+  - www.asiacuan303-site.pro
+
 [astalavista.us] (3 removed)
   - ads.astalavista.us
   - phpads.astalavista.us
@@ -4541,6 +4551,9 @@
   - ipm.atm.youku.com
   - m.atm.youku.com
   - val.atm.youku.com
+
+[attn.tv] (1 removed)
+  - samsung.attn.tv
 
 [atw.hu] (1 removed)
   - users.atw.hu
@@ -4756,6 +4769,9 @@
 [boomtrain.com] (1 removed)
   - api.boomtrain.com
 
+[borealisglow.shop] (1 removed)
+  - www.borealisglow.shop
+
 [borrm8trk.com] (1 removed)
   - www.borrm8trk.com
 
@@ -4949,7 +4965,7 @@
 [cdert34.com] (1 removed)
   - www.cdert34.com
 
-[cdn.optimizely.com] (1087 removed)
+[cdn.optimizely.com] (1086 removed)
   - a10083930701.cdn.optimizely.com
   - a1010542634.cdn.optimizely.com
   - a10135402646.cdn.optimizely.com
@@ -5812,7 +5828,6 @@
   - a4728235229970432.cdn.optimizely.com
   - a4744342993108992.cdn.optimizely.com
   - a4762608166240256.cdn.optimizely.com
-  - a4804167382859776.cdn.optimizely.com
   - a4806508815319040.cdn.optimizely.com
   - a4808268718538752.cdn.optimizely.com
   - a48120048.cdn.optimizely.com
@@ -5842,7 +5857,6 @@
   - a5113954737848320.cdn.optimizely.com
   - a5132049628004352.cdn.optimizely.com
   - a5133694441095168.cdn.optimizely.com
-  - a5159500294914048.cdn.optimizely.com
   - a5160292989009920.cdn.optimizely.com
   - a5171550442225664.cdn.optimizely.com
   - a5173948275490816.cdn.optimizely.com
@@ -5936,6 +5950,7 @@
   - a6329739917393920.cdn.optimizely.com
   - a6372928330137600.cdn.optimizely.com
   - a6376052200046592.cdn.optimizely.com
+  - a6380391745978368.cdn.optimizely.com
   - a6447876130209792.cdn.optimizely.com
   - a6451678757519360.cdn.optimizely.com
   - a6460373360967680.cdn.optimizely.com
@@ -6107,6 +6122,9 @@
 [circulate.com] (1 removed)
   - data.circulate.com
 
+[cistaplatarna.com] (1 removed)
+  - www.cistaplatarna.com
+
 [cj.com] (1 removed)
   - affiliatepluginintegration.cj.com
 
@@ -6191,7 +6209,7 @@
 [cm.ksmobile.com] (1 removed)
   - dl.cm.ksmobile.com
 
-[cnzz.com] (69 removed)
+[cnzz.com] (68 removed)
   - c.cnzz.com
   - ei.cnzz.com
   - gxbr.cnzz.com
@@ -6213,7 +6231,6 @@
   - hzs8.cnzz.com
   - hzs9.cnzz.com
   - icon.cnzz.com
-  - new.cnzz.com
   - q.cnzz.com
   - q.gds.cnzz.com
   - q1.cnzz.com
@@ -6296,9 +6313,6 @@
 [compare3par.com] (1 removed)
   - www.compare3par.com
 
-[conceivesaucerfalcon.com] (1 removed)
-  - www.conceivesaucerfalcon.com
-
 [conde.digital] (4 removed)
   - ads-static.conde.digital
   - globalservices.conde.digital
@@ -6380,6 +6394,9 @@
 
 [crypto2.bnd-group.com] (1 removed)
   - www.crypto2.bnd-group.com
+
+[cryptolend-ai.com] (1 removed)
+  - www.cryptolend-ai.com
 
 [csjplatform.com] (1 removed)
   - reward-api.csjplatform.com
@@ -6620,9 +6637,6 @@
 
 [digitalproserver.com] (1 removed)
   - mango-web-metrics.digitalproserver.com
-
-[diguver.com] (1 removed)
-  - www.diguver.com
 
 [disneyadvertising.com] (2 removed)
   - ads.digital.disneyadvertising.com
@@ -6990,9 +7004,6 @@
 [easycounter.com] (1 removed)
   - out.easycounter.com
 
-[easygoingmarket.shop] (1 removed)
-  - www.easygoingmarket.shop
-
 [easyhash.io] (1 removed)
   - grf.easyhash.io
 
@@ -7242,6 +7253,9 @@
 
 [eg59mvbxykwqqf4i3x.cyou] (1 removed)
   - 5kflgiu.eg59mvbxykwqqf4i3x.cyou
+
+[egvillagemalldj.shop] (1 removed)
+  - www.egvillagemalldj.shop
 
 [ehonline.eu] (1 removed)
   - news.ehonline.eu
@@ -8061,6 +8075,9 @@
 [garageserviceoperation.com] (1 removed)
   - api.garageserviceoperation.com
 
+[garnetbear.shop] (1 removed)
+  - www.garnetbear.shop
+
 [gatekeeperapp.net] (1 removed)
   - www.gatekeeperapp.net
 
@@ -8730,9 +8747,6 @@
 [gy2ur1wmquh2cinw914xbwvi119714m.cyou] (1 removed)
   - 6p7.gy2ur1wmquh2cinw914xbwvi119714m.cyou
 
-[h45pmx1.cn] (1 removed)
-  - www.h45pmx1.cn
-
 [h6gy3iw2mfz2cuv9mcxm9.cyou] (1 removed)
   - qjh.h6gy3iw2mfz2cuv9mcxm9.cyou
 
@@ -8751,15 +8765,15 @@
 [hansvanderwerf.nl] (1 removed)
   - www.hansvanderwerf.nl
 
+[hao.360.cn] (1 removed)
+  - click.stat.hao.360.cn
+
 [happyyong.com] (1 removed)
   - www.happyyong.com
 
 [hartnessintl.com] (2 removed)
   - go.hartnessintl.com
   - www.hartnessintl.com
-
-[hashvault.pro] (1 removed)
-  - pool.hashvault.pro
 
 [hautboyhellen.com] (1 removed)
   - iv.hautboyhellen.com
@@ -8850,9 +8864,6 @@
 [hy1jf5i4nkymqfnm3tqqg7u.cyou] (1 removed)
   - 3y1r1wu8qqguznl.hy1jf5i4nkymqfnm3tqqg7u.cyou
 
-[hyperphp.com] (1 removed)
-  - 54122sad.hyperphp.com
-
 [hyros.com] (2 removed)
   - t.hyros.com
   - tracking.hyros.com
@@ -8927,12 +8938,17 @@
 [img-taboola.com] (1 removed)
   - img.img-taboola.com
 
+[immediate-galaxy-app.com] (1 removed)
+  - www.immediate-galaxy-app.com
+
+[immediate-i1dexair.com] (1 removed)
+  - www.immediate-i1dexair.com
+
 [immo-news24.de] (1 removed)
   - mail.immo-news24.de
 
-[impact-ad.jp] (3 removed)
+[impact-ad.jp] (2 removed)
   - ak.impact-ad.jp
-  - as.dc.impact-ad.jp
   - aw.dw.impact-ad.jp
 
 [impendtewter.com] (1 removed)
@@ -9052,9 +9068,6 @@
 [intellisuggest.com] (1 removed)
   - www.intellisuggest.com
 
-[invescoelectric.com] (1 removed)
-  - www.invescoelectric.com
-
 [iom7zehwzmq7rvzfz.cyou] (1 removed)
   - cu2tz56q4i.iom7zehwzmq7rvzfz.cyou
 
@@ -9092,25 +9105,6 @@
 
 [ironyporno.com] (1 removed)
   - bkprmw.ironyporno.com
-
-[isnssdk.com] (17 removed)
-  - dm.isnssdk.com
-  - h5.isnssdk.com
-  - hotapi-va.isnssdk.com
-  - i.isnssdk.com
-  - i16-tb.isnssdk.com
-  - ichannel.isnssdk.com
-  - imapi-sg.isnssdk.com
-  - log-mva.isnssdk.com
-  - log-tb.isnssdk.com
-  - log.isnssdk.com
-  - mon.isnssdk.com
-  - monitor.isnssdk.com
-  - open.isnssdk.com
-  - pangolin16.isnssdk.com
-  - rtlog.isnssdk.com
-  - tnc16-alisg.isnssdk.com
-  - tnc16-useast1a.isnssdk.com
 
 [isoroms.com] (1 removed)
   - gta-5-11.isoroms.com
@@ -9255,6 +9249,9 @@
   - cdn-prod.kampyle.com
   - udc-neb.kampyle.com
 
+[kanms.uk] (1 removed)
+  - www.kanms.uk
+
 [kataweb.it] (2 removed)
   - click.kataweb.it
   - logger.kataweb.it
@@ -9358,6 +9355,9 @@
 [korlumo.com] (1 removed)
   - st.korlumo.com
 
+[krumeline.net] (1 removed)
+  - www.krumeline.net
+
 [kuluji.xyz] (1 removed)
   - t.kuluji.xyz
 
@@ -9438,9 +9438,6 @@
 [ledger-live-web.io] (1 removed)
   - app.ledger-live-web.io
 
-[legalesbcp.site] (1 removed)
-  - www.legalesbcp.site
-
 [levit8mzhwt4yk9nbwz1bfbw8h55exl.cyou] (1 removed)
   - k5.levit8mzhwt4yk9nbwz1bfbw8h55exl.cyou
 
@@ -9490,9 +9487,6 @@
   - myblog-z4u5lhdbk9.live-website.com
   - myhostingforword-aw59mg2gh6.live-website.com
 
-[liveadclicks.com] (1 removed)
-  - www.liveadclicks.com
-
 [livebet-app.fr] (1 removed)
   - www.livebet-app.fr
 
@@ -9534,6 +9528,9 @@
 
 [ln5n7gu14yikp189jgpjvok42nqk32x.cyou] (1 removed)
   - 3mnh.ln5n7gu14yikp189jgpjvok42nqk32x.cyou
+
+[loansfield.com] (1 removed)
+  - www.loansfield.com
 
 [loantrck.com] (1 removed)
   - t.loantrck.com
@@ -9665,9 +9662,6 @@
 [manawa-mai.ac.nz] (2 removed)
   - track.manawa-mai.ac.nz
   - www.manawa-mai.ac.nz
-
-[mangolinks.co] (1 removed)
-  - www.mangolinks.co
 
 [manisteenews.com] (1 removed)
   - z210.manisteenews.com
@@ -10575,7 +10569,7 @@
   - api.omnilocal.ai
   - static.omnilocal.ai
 
-[omtrdc.net] (5911 removed)
+[omtrdc.net] (5906 removed)
   - 1005freshradio.ca.ssl.sc.omtrdc.net
   - 1011bigfm.com.ssl.sc.omtrdc.net
   - 1019rock.ca.ssl.sc.omtrdc.net
@@ -10823,7 +10817,6 @@
   - allianzglobalinvestors-service.ch.ssl.sc.omtrdc.net
   - allianzlife.com.sc.omtrdc.net
   - allianzlife.com.ssl.sc.omtrdc.net
-  - allnipponairwayscolt.tt.omtrdc.net
   - alloyio.com.ssl.sc.omtrdc.net
   - allstate.com.ssl.sc.omtrdc.net
   - allstate.sc.omtrdc.net
@@ -10835,8 +10828,6 @@
   - ally.com.ssl.d1.sc.omtrdc.net
   - ally.tt.omtrdc.net
   - altriagroupinc.tt.omtrdc.net
-  - amadeus.d3.sc.omtrdc.net
-  - amadeus.tt.omtrdc.net
   - amaltherapeutics.com.sc.omtrdc.net
   - amazoncustomerservice.d2.sc.omtrdc.net
   - amazonfulfillmentservices.sc.omtrdc.net
@@ -11214,7 +11205,6 @@
   - belfius.be.ssl.sc.omtrdc.net
   - belk.com.sc.omtrdc.net
   - belk.com.ssl.sc.omtrdc.net
-  - belk.d1.sc.omtrdc.net
   - bell.ca.ssl.sc.omtrdc.net
   - bellacor.com.ssl.sc.omtrdc.net
   - bellator.com.sc.omtrdc.net
@@ -12181,7 +12171,6 @@
   - disney.tt.omtrdc.net
   - disneyextras.fr.ssl.sc.omtrdc.net
   - disneyinternational.hb-api.omtrdc.net
-  - disneyinternational.sc.omtrdc.net
   - disneyinternational.tt.omtrdc.net
   - disneymagicalmoments.co.uk.ssl.sc.omtrdc.net
   - disneymagicmoments.co.uk.ssl.sc.omtrdc.net
@@ -12441,7 +12430,6 @@
   - esrx.com.ssl.sc.omtrdc.net
   - essent.nl.ssl.d2.sc.omtrdc.net
   - essomastercard.no.ssl.sc.omtrdc.net
-  - estadao.or1.sc.omtrdc.net
   - estascontratado.com.sc.omtrdc.net
   - estascontratado.com.ssl.sc.omtrdc.net
   - estoniancu.com.ssl.sc.omtrdc.net
@@ -13244,7 +13232,6 @@
   - inalco.com.ssl.sc.omtrdc.net
   - incommholdings.sc.omtrdc.net
   - incommholdings.tt.omtrdc.net
-  - incredibleindia.tt.omtrdc.net
   - ind1-pool.tt.omtrdc.net
   - independentcitymarket.ca.ssl.sc.omtrdc.net
   - independentmail.com.ssl.sc.omtrdc.net
@@ -13268,7 +13255,6 @@
   - infomedics.it.ssl.sc.omtrdc.net
   - informa.com.sc.omtrdc.net
   - informa.com.ssl.sc.omtrdc.net
-  - informaglobalexhibitions.d3.sc.omtrdc.net
   - infotorg.d2.sc.omtrdc.net
   - infracapital.co.uk.ssl.sc.omtrdc.net
   - ing.d3.sc.omtrdc.net
@@ -15164,6 +15150,8 @@
   - se.ssl.d3.sc.omtrdc.net
   - seabourn.com.sc.omtrdc.net
   - seabourn.com.ssl.sc.omtrdc.net
+  - seagate.sc.omtrdc.net
+  - seagate.tt.omtrdc.net
   - searchautoparts.com.ssl.sc.omtrdc.net
   - searchdiscovery.com.ssl.sc.omtrdc.net
   - sears.com.d1.sc.omtrdc.net
@@ -15415,6 +15403,7 @@
   - sonynetworkentertainment.sc.omtrdc.net
   - sonynetworkentertainment.ssl.d1.sc.omtrdc.net
   - sonypmmglobal.d1.sc.omtrdc.net
+  - sonysonet.tt.omtrdc.net
   - sonysongpal.sc.omtrdc.net
   - soundsofpertussis.com.ssl.d1.sc.omtrdc.net
   - sourceesb.com.ssl.sc.omtrdc.net
@@ -15624,7 +15613,6 @@
   - tafequeensland.tt.omtrdc.net
   - tagespiegel.tt.omtrdc.net
   - taigranada.com.ssl.sc.omtrdc.net
-  - taitra.tt.omtrdc.net
   - takami-labo.com.sc.omtrdc.net
   - takami-labo.com.ssl.sc.omtrdc.net
   - takedahcp.com.ssl.sc.omtrdc.net
@@ -15784,6 +15772,7 @@
   - thetowntalk.com.sc.omtrdc.net
   - thetowntalk.com.ssl.d1.sc.omtrdc.net
   - thetruth.com.ssl.sc.omtrdc.net
+  - theuniversityofauckl.tt.omtrdc.net
   - thevanguardgroup.tt.omtrdc.net
   - thewhitecompany.com.sc.omtrdc.net
   - thewhitecompany.com.ssl.sc.omtrdc.net
@@ -16577,10 +16566,6 @@
 [ottera.tv] (1 removed)
   - api-ott-adnet-oan.ottera.tv
 
-[ourdream.ai] (2 removed)
-  - clk.ourdream.ai
-  - core.ourdream.ai
-
 [outonixan.com] (1 removed)
   - www.outonixan.com
 
@@ -16650,7 +16635,7 @@
   - cas.avalon.perfdrive.com
   - cdn.perfdrive.com
 
-[perimeterx.net] (123 removed)
+[perimeterx.net] (121 removed)
   - collector-a.perimeterx.net
   - collector-dl82i3ui.perimeterx.net
   - collector-global-http-lb-dsr-poc.perimeterx.net
@@ -16707,7 +16692,6 @@
   - collector-pxgnttli3a.perimeterx.net
   - collector-pxgw9avgdm.perimeterx.net
   - collector-pxgwpp4wus.perimeterx.net
-  - collector-pxhs8nb9wj.perimeterx.net
   - collector-pxhxem8del.perimeterx.net
   - collector-pxhyx10rg3.perimeterx.net
   - collector-pxikkul2rm.perimeterx.net
@@ -16728,7 +16712,6 @@
   - collector-pxn4sk5tyr.perimeterx.net
   - collector-pxn4vzfscm.perimeterx.net
   - collector-pxnp9b16cq.perimeterx.net
-  - collector-pxnuo9ipln.perimeterx.net
   - collector-pxo97ybh4j.perimeterx.net
   - collector-pxp5ddh5ft.perimeterx.net
   - collector-pxp6kjrele.cl6.perimeterx.net
@@ -16822,9 +16805,6 @@
 
 [piwik.zici.fr] (1 removed)
   - www.piwik.zici.fr
-
-[pixels.ai] (1 removed)
-  - analytics.pixels.ai
 
 [planetbrace.com] (1 removed)
   - www.planetbrace.com
@@ -17297,8 +17277,9 @@
 [rr1cbbr7yychgx.cyou] (1 removed)
   - qz4tvlbx1qbtlv.rr1cbbr7yychgx.cyou
 
-[rs6.net] (1 removed)
+[rs6.net] (2 removed)
   - 9ez6jphbb.cc.rs6.net
+  - a.rs6.net
 
 [rsbrjk4ik.com] (1 removed)
   - www.rsbrjk4ik.com
@@ -17377,9 +17358,6 @@
 
 [rudderlabs.com] (1 removed)
   - cdn.rudderlabs.com
-
-[rvrpushserv.com] (1 removed)
-  - www.rvrpushserv.com
 
 [ryj696m5t9u85b8q7g.cyou] (1 removed)
   - jxexzw.ryj696m5t9u85b8q7g.cyou
@@ -18657,9 +18635,6 @@
 [topblogs.com.ph] (1 removed)
   - www.topblogs.com.ph
 
-[toplaygame.ru] (1 removed)
-  - r.toplaygame.ru
-
 [topworld.nl] (1 removed)
   - www.topworld.nl
 
@@ -18811,9 +18786,6 @@
 
 [tropicalsummer.xyz] (1 removed)
   - redir.tropicalsummer.xyz
-
-[trucktirehotline.com] (1 removed)
-  - www.trucktirehotline.com
 
 [trustcnt.online] (1 removed)
   - a.trustcnt.online
@@ -18968,7 +18940,7 @@
 [ur5tyhny69q53nntcz.cyou] (1 removed)
   - 8nqp2.ur5tyhny69q53nntcz.cyou
 
-[urbanairship.com] (53 removed)
+[urbanairship.com] (54 removed)
   - c00001-dl.urbanairship.com
   - c00028-dl.urbanairship.com
   - c00029-dl.urbanairship.com
@@ -19020,6 +18992,7 @@
   - go.urbanairship.com
   - remote-data.urbanairship.com
   - sbux-dl.urbanairship.com
+  - sky-dl.urbanairship.com
   - web-push-api.urbanairship.com
   - web-sdk.urbanairship.com
 
@@ -19986,6 +19959,9 @@
 
 [zwihqle6r4bz7ek.cyou] (1 removed)
   - i.zwihqle6r4bz7ek.cyou
+
+[zxclan.com] (1 removed)
+  - cdn.zxclan.com
 
 [zxn3766g7m3tbjlx7.cyou] (1 removed)
   - f.zxn3766g7m3tbjlx7.cyou
