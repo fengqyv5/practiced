@@ -1,4 +1,4 @@
-# Removed Subdomains Report (15,109 total)
+# Removed Subdomains Report (15,117 total)
 # Format: [Parent Domain] -> Removed Subdomains
 
 [00254ab6322fb418ceb2495152f81bcc5259a917.com] (1 removed)
@@ -1805,9 +1805,6 @@
 
 [accesstra.de] (1 removed)
   - imp.accesstra.de
-
-[accrudonage.net] (1 removed)
-  - www.accrudonage.net
 
 [activisionnews.com] (1 removed)
   - www.activisionnews.com
@@ -3918,9 +3915,6 @@
 [alpenrose-mode.com] (1 removed)
   - www.alpenrose-mode.com
 
-[altarendora.shop] (1 removed)
-  - www.altarendora.shop
-
 [amazon-adsystem.com] (206 removed)
   - aax-adx.ap-southeast.3px.axp.amazon-adsystem.com
   - aax-adx.eu-west.3px.axp.amazon-adsystem.com
@@ -4533,9 +4527,6 @@
 [asdfg23.com] (1 removed)
   - www.asdfg23.com
 
-[asiacuan303-site.pro] (1 removed)
-  - www.asiacuan303-site.pro
-
 [astalavista.us] (3 removed)
   - ads.astalavista.us
   - phpads.astalavista.us
@@ -4668,6 +4659,9 @@
 [belgiantrain.be.data.adobedc.net] (1 removed)
   - data.email.belgiantrain.be.data.adobedc.net
 
+[bengbeng.com] (1 removed)
+  - www.bengbeng.com
+
 [berg-6-82.com] (1 removed)
   - www.berg-6-82.com
 
@@ -4769,9 +4763,6 @@
 [boomtrain.com] (1 removed)
   - api.boomtrain.com
 
-[borealisglow.shop] (1 removed)
-  - www.borealisglow.shop
-
 [borrm8trk.com] (1 removed)
   - www.borrm8trk.com
 
@@ -4861,6 +4852,11 @@
 
 [by31x2o62bknl6996wv.cyou] (1 removed)
   - 42.by31x2o62bknl6996wv.cyou
+
+[bydata.com] (3 removed)
+  - pbjs-stream.bydata.com
+  - telemetry-events.bydata.com
+  - telemetry.bydata.com
 
 [c1qoyyyjlnkx4h.cyou] (1 removed)
   - uc5gbql.c1qoyyyjlnkx4h.cyou
@@ -6122,9 +6118,6 @@
 [circulate.com] (1 removed)
   - data.circulate.com
 
-[cistaplatarna.com] (1 removed)
-  - www.cistaplatarna.com
-
 [cj.com] (1 removed)
   - affiliatepluginintegration.cj.com
 
@@ -6394,9 +6387,6 @@
 
 [crypto2.bnd-group.com] (1 removed)
   - www.crypto2.bnd-group.com
-
-[cryptolend-ai.com] (1 removed)
-  - www.cryptolend-ai.com
 
 [csjplatform.com] (1 removed)
   - reward-api.csjplatform.com
@@ -6908,10 +6898,6 @@
 [driftt.com] (1 removed)
   - js.driftt.com
 
-[drmartenbootseu.com] (2 removed)
-  - eu.drmartenbootseu.com
-  - eur.drmartenbootseu.com
-
 [dtignite.com] (32 removed)
   - clientapi-amer1.dtignite.com
   - clientapi-amx.dtignite.com
@@ -7253,9 +7239,6 @@
 
 [eg59mvbxykwqqf4i3x.cyou] (1 removed)
   - 5kflgiu.eg59mvbxykwqqf4i3x.cyou
-
-[egvillagemalldj.shop] (1 removed)
-  - www.egvillagemalldj.shop
 
 [ehonline.eu] (1 removed)
   - news.ehonline.eu
@@ -8074,9 +8057,6 @@
 
 [garageserviceoperation.com] (1 removed)
   - api.garageserviceoperation.com
-
-[garnetbear.shop] (1 removed)
-  - www.garnetbear.shop
 
 [gatekeeperapp.net] (1 removed)
   - www.gatekeeperapp.net
@@ -8938,12 +8918,6 @@
 [img-taboola.com] (1 removed)
   - img.img-taboola.com
 
-[immediate-galaxy-app.com] (1 removed)
-  - www.immediate-galaxy-app.com
-
-[immediate-i1dexair.com] (1 removed)
-  - www.immediate-i1dexair.com
-
 [immo-news24.de] (1 removed)
   - mail.immo-news24.de
 
@@ -9106,6 +9080,25 @@
 [ironyporno.com] (1 removed)
   - bkprmw.ironyporno.com
 
+[isnssdk.com] (17 removed)
+  - dm.isnssdk.com
+  - h5.isnssdk.com
+  - hotapi-va.isnssdk.com
+  - i.isnssdk.com
+  - i16-tb.isnssdk.com
+  - ichannel.isnssdk.com
+  - imapi-sg.isnssdk.com
+  - log-mva.isnssdk.com
+  - log-tb.isnssdk.com
+  - log.isnssdk.com
+  - mon.isnssdk.com
+  - monitor.isnssdk.com
+  - open.isnssdk.com
+  - pangolin16.isnssdk.com
+  - rtlog.isnssdk.com
+  - tnc16-alisg.isnssdk.com
+  - tnc16-useast1a.isnssdk.com
+
 [isoroms.com] (1 removed)
   - gta-5-11.isoroms.com
 
@@ -9249,9 +9242,6 @@
   - cdn-prod.kampyle.com
   - udc-neb.kampyle.com
 
-[kanms.uk] (1 removed)
-  - www.kanms.uk
-
 [kataweb.it] (2 removed)
   - click.kataweb.it
   - logger.kataweb.it
@@ -9354,9 +9344,6 @@
 
 [korlumo.com] (1 removed)
   - st.korlumo.com
-
-[krumeline.net] (1 removed)
-  - www.krumeline.net
 
 [kuluji.xyz] (1 removed)
   - t.kuluji.xyz
@@ -9879,9 +9866,6 @@
   - ad.medyanetads.com
   - cdn.medyanetads.com
 
-[meinsmartshop.com] (1 removed)
-  - www.meinsmartshop.com
-
 [menepe.com] (1 removed)
   - t.menepe.com
 
@@ -10105,8 +10089,10 @@
 [mqhzdl.com] (1 removed)
   - www.mqhzdl.com
 
-[mradx.net] (2 removed)
+[mradx.net] (4 removed)
+  - d.mradx.net
   - d0.mradx.net
+  - m.mradx.net
   - r0.mradx.net
 
 [msewin.com] (1 removed)
@@ -17004,6 +16990,9 @@
   - uefa.pushwoosh.com
   - wetter.pushwoosh.com
 
+[pusku.pro] (1 removed)
+  - m.pusku.pro
+
 [pussysaga.com] (1 removed)
   - cdn.welcome.pussysaga.com
 
@@ -17277,9 +17266,8 @@
 [rr1cbbr7yychgx.cyou] (1 removed)
   - qz4tvlbx1qbtlv.rr1cbbr7yychgx.cyou
 
-[rs6.net] (2 removed)
+[rs6.net] (1 removed)
   - 9ez6jphbb.cc.rs6.net
-  - a.rs6.net
 
 [rsbrjk4ik.com] (1 removed)
   - www.rsbrjk4ik.com
