@@ -1,4 +1,4 @@
-# Removed Subdomains Report (15,117 total)
+# Removed Subdomains Report (15,116 total)
 # Format: [Parent Domain] -> Removed Subdomains
 
 [00254ab6322fb418ceb2495152f81bcc5259a917.com] (1 removed)
@@ -8058,9 +8058,6 @@
 [garageserviceoperation.com] (1 removed)
   - api.garageserviceoperation.com
 
-[gatekeeperapp.net] (1 removed)
-  - www.gatekeeperapp.net
-
 [gbl007.com] (1 removed)
   - www.gbl007.com
 
@@ -14311,7 +14308,6 @@
   - nissanheliosna.tt.omtrdc.net
   - nissanheliossa.d3.sc.omtrdc.net
   - nissanheliossa.tt.omtrdc.net
-  - nissanjp.sc.omtrdc.net
   - nl.d1.sc.omtrdc.net
   - nl.d2.sc.omtrdc.net
   - nl.d3.sc.omtrdc.net
@@ -16044,6 +16040,7 @@
   - usbank.com.ssl.d2.sc.omtrdc.net
   - usbank.tt.omtrdc.net
   - usfoods.tt.omtrdc.net
+  - usga.sc.omtrdc.net
   - usonly.sc.omtrdc.net
   - uspharmacopeia.sc.omtrdc.net
   - usta.d2.sc.omtrdc.net
