@@ -1,4 +1,4 @@
-# Removed Subdomains Report (15,116 total)
+# Removed Subdomains Report (15,120 total)
 # Format: [Parent Domain] -> Removed Subdomains
 
 [00254ab6322fb418ceb2495152f81bcc5259a917.com] (1 removed)
@@ -4659,9 +4659,6 @@
 [belgiantrain.be.data.adobedc.net] (1 removed)
   - data.email.belgiantrain.be.data.adobedc.net
 
-[bengbeng.com] (1 removed)
-  - www.bengbeng.com
-
 [berg-6-82.com] (1 removed)
   - www.berg-6-82.com
 
@@ -6144,6 +6141,9 @@
 
 [clarity.unifininc.com] (1 removed)
   - url692.clarity.unifininc.com
+
+[clearsharewardage-ie.com] (1 removed)
+  - www.clearsharewardage-ie.com
 
 [cleverpush.com] (12 removed)
   - app.cleverpush.com
@@ -7744,12 +7744,10 @@
 [flashtrack.net] (1 removed)
   - coreg.flashtrack.net
 
-[flowldsd.online] (5 removed)
-  - tq-eu.flowldsd.online
-  - tq.flowldsd.online
-  - xml-eu-v4.flowldsd.online
-  - xml-v4.flowldsd.online
-  - xml.flowldsd.online
+[flowldsb.online] (3 removed)
+  - tq.flowldsb.online
+  - xml-v4.flowldsb.online
+  - xml.flowldsb.online
 
 [flowln.com] (1 removed)
   - look.flowln.com
@@ -7775,6 +7773,9 @@
 
 [fodgfip.fr] (1 removed)
   - www.fodgfip.fr
+
+[fogavokygysypa.com] (1 removed)
+  - jssdk.fogavokygysypa.com
 
 [footprintpredict.com] (1 removed)
   - pre.footprintpredict.com
@@ -8348,6 +8349,9 @@
 
 [grb24e28ovlqn5e8m3wohjr.cyou] (1 removed)
   - 5.grb24e28ovlqn5e8m3wohjr.cyou
+
+[greenbeanbuddy.com] (1 removed)
+  - ryrv0j.greenbeanbuddy.com
 
 [grondberg.de] (1 removed)
   - www.grondberg.de
@@ -10323,6 +10327,10 @@
 [newsgrupocatalanaoccidente.com] (1 removed)
   - www.newsgrupocatalanaoccidente.com
 
+[newsmaxwidget.com] (2 removed)
+  - assets.newsmaxwidget.com
+  - trends.newsmaxwidget.com
+
 [newsplusultra.es] (1 removed)
   - www.newsplusultra.es
 
@@ -10552,7 +10560,7 @@
   - api.omnilocal.ai
   - static.omnilocal.ai
 
-[omtrdc.net] (5906 removed)
+[omtrdc.net] (5905 removed)
   - 1005freshradio.ca.ssl.sc.omtrdc.net
   - 1011bigfm.com.ssl.sc.omtrdc.net
   - 1019rock.ca.ssl.sc.omtrdc.net
@@ -16040,7 +16048,6 @@
   - usbank.com.ssl.d2.sc.omtrdc.net
   - usbank.tt.omtrdc.net
   - usfoods.tt.omtrdc.net
-  - usga.sc.omtrdc.net
   - usonly.sc.omtrdc.net
   - uspharmacopeia.sc.omtrdc.net
   - usta.d2.sc.omtrdc.net
@@ -18925,7 +18932,7 @@
 [ur5tyhny69q53nntcz.cyou] (1 removed)
   - 8nqp2.ur5tyhny69q53nntcz.cyou
 
-[urbanairship.com] (54 removed)
+[urbanairship.com] (57 removed)
   - c00001-dl.urbanairship.com
   - c00028-dl.urbanairship.com
   - c00029-dl.urbanairship.com
@@ -18946,11 +18953,14 @@
   - c00157-dl.urbanairship.com
   - c00158-dl.urbanairship.com
   - c00162-dl.urbanairship.com
+  - c00168-dl.urbanairship.com
   - c00178-dl.urbanairship.com
+  - c00180-dl.urbanairship.com
   - c00186-dl.urbanairship.com
   - c00191-dl.urbanairship.com
   - c00197-dl.urbanairship.com
   - c00223-dl.urbanairship.com
+  - c00239-dl.urbanairship.com
   - c00241-dl.urbanairship.com
   - c00250-dl.urbanairship.com
   - c00252-dl.urbanairship.com
