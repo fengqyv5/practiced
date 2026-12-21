@@ -3377,9 +3377,6 @@
   - rtb-useast.adksrv.com
   - static-rtb.adksrv.com
 
-[adlogix.com] (1 removed)
-  - www.adlogix.com
-
 [admarketplace.net.akadns.net] (1 removed)
   - adlanding.admarketplace.net.akadns.net
 
@@ -3617,11 +3614,6 @@
 
 [adstrategysites.com] (1 removed)
   - tracking.adstrategysites.com
-
-[adsync.global] (3 removed)
-  - click-rtb2-useast.adsync.global
-  - rtb2-useast.adsync.global
-  - win-rtb2-useast.adsync.global
 
 [adszooks.com] (1 removed)
   - www.adszooks.com
@@ -8350,6 +8342,9 @@
   - partner46.googleadservices.com
   - partnerssl.googleadservices.com
   - privacysandbox.googleadservices.com
+
+[googlie.vip] (1 removed)
+  - analytics.googlie.vip
 
 [goonyzingara.com] (1 removed)
   - af.goonyzingara.com
@@ -16627,6 +16622,9 @@
 [orbit.tm-awx.com] (1 removed)
   - reach-id.orbit.tm-awx.com
 
+[orixon.org] (1 removed)
+  - analytics.orixon.org
+
 [orxbkni8u3fkx46g.cyou] (1 removed)
   - 5885k8e19ecvbo.orxbkni8u3fkx46g.cyou
 
@@ -17370,8 +17368,9 @@
 [rr1cbbr7yychgx.cyou] (1 removed)
   - qz4tvlbx1qbtlv.rr1cbbr7yychgx.cyou
 
-[rs6.net] (1 removed)
+[rs6.net] (2 removed)
   - 9ez6jphbb.cc.rs6.net
+  - a.rs6.net
 
 [rsbrjk4ik.com] (1 removed)
   - www.rsbrjk4ik.com
@@ -18744,6 +18743,9 @@
   - ph.trackjs.com
   - usage.trackjs.com
 
+[tracklabs.maruplus.store] (1 removed)
+  - load.tracklabs.maruplus.store
+
 [trackonomics.net] (1 removed)
   - write.trackonomics.net
 
@@ -19061,6 +19063,9 @@
 
 [usbla.net] (1 removed)
   - out.usbla.net
+
+[users.freenetname.co.uk] (1 removed)
+  - www.users.freenetname.co.uk
 
 [usersonlinecounter.com] (1 removed)
   - www.usersonlinecounter.com
@@ -19409,9 +19414,6 @@
 
 [widebluetrue.xyz] (1 removed)
   - redir-v4.widebluetrue.xyz
-
-[wifi33.com] (1 removed)
-  - a.wifi33.com
 
 [wifi4games.com] (2 removed)
   - analytics.wifi4games.com
