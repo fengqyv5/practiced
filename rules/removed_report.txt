@@ -1,4 +1,4 @@
-# Removed Subdomains Report (16,455 total)
+# Removed Subdomains Report (16,442 total)
 # Format: [Parent Domain] -> Removed Subdomains
 
 [000dn.com] (1 removed)
@@ -139,7 +139,7 @@
 [2lyikhpb5bigj64nj7.cyou] (1 removed)
   - 5l4f8bq.2lyikhpb5bigj64nj7.cyou
 
-[2o7.net] (2182 removed)
+[2o7.net] (2183 removed)
   - 032lexusdealers.112.2o7.net
   - 1-2-fly.com.102.122.2o7.net
   - 102.112.2o7.net
@@ -454,6 +454,7 @@
   - brocade.com.102.122.2o7.net
   - bruceclay.112.2o7.net
   - brvknwldgcntrb2bbrvknowledgecenter.112.2o7.net
+  - budget.112.2o7.net
   - buell.com.102.122.2o7.net
   - builderonlinecom.112.2o7.net
   - bulldog.122.2o7.net
@@ -2911,9 +2912,6 @@
 
 [ab8965471225.vip] (1 removed)
   - www.ab8965471225.vip
-
-[abc.xo368kuy.space] (1 removed)
-  - load.abc.xo368kuy.space
 
 [abf0864b1b.com] (1 removed)
   - 7d55f566a6.abf0864b1b.com
@@ -10360,25 +10358,6 @@
 [ironyporno.com] (1 removed)
   - bkprmw.ironyporno.com
 
-[isnssdk.com] (17 removed)
-  - dm.isnssdk.com
-  - h5.isnssdk.com
-  - hotapi-va.isnssdk.com
-  - i.isnssdk.com
-  - i16-tb.isnssdk.com
-  - ichannel.isnssdk.com
-  - imapi-sg.isnssdk.com
-  - log-mva.isnssdk.com
-  - log-tb.isnssdk.com
-  - log.isnssdk.com
-  - mon.isnssdk.com
-  - monitor.isnssdk.com
-  - open.isnssdk.com
-  - pangolin16.isnssdk.com
-  - rtlog.isnssdk.com
-  - tnc16-alisg.isnssdk.com
-  - tnc16-useast1a.isnssdk.com
-
 [isoroms.com] (1 removed)
   - gta-5-11.isoroms.com
 
@@ -11967,7 +11946,7 @@
   - api.omnilocal.ai
   - static.omnilocal.ai
 
-[omtrdc.net] (5911 removed)
+[omtrdc.net] (5913 removed)
   - 1005freshradio.ca.ssl.sc.omtrdc.net
   - 1011bigfm.com.ssl.sc.omtrdc.net
   - 1019rock.ca.ssl.sc.omtrdc.net
@@ -12215,6 +12194,7 @@
   - allianzglobalinvestors-service.ch.ssl.sc.omtrdc.net
   - allianzlife.com.sc.omtrdc.net
   - allianzlife.com.ssl.sc.omtrdc.net
+  - allnipponairwayscolt.tt.omtrdc.net
   - alloyio.com.ssl.sc.omtrdc.net
   - allstate.com.ssl.sc.omtrdc.net
   - allstate.sc.omtrdc.net
@@ -12701,6 +12681,7 @@
   - bluecrossma.com.ssl.sc.omtrdc.net
   - bluegrasscellular.com.ssl.sc.omtrdc.net
   - bluemercury.tt.omtrdc.net
+  - blueshieldca.tt.omtrdc.net
   - bmc.com.sc.omtrdc.net
   - bmc.com.ssl.sc.omtrdc.net
   - bmo.com.d1.sc.omtrdc.net
@@ -20205,6 +20186,9 @@
 [treehousei.com] (1 removed)
   - mv.treehousei.com
 
+[treesmajestic.com] (1 removed)
+  - www.treesmajestic.com
+
 [trefferchat.com] (1 removed)
   - www.trefferchat.com
 
@@ -20240,6 +20224,9 @@
 
 [tubymn9xqj776q.cyou] (1 removed)
   - w.tubymn9xqj776q.cyou
+
+[tudou.com] (1 removed)
+  - ad.api.3g.tudou.com
 
 [tuninglinie.de] (1 removed)
   - www.tuninglinie.de
