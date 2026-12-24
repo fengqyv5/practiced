@@ -1,4 +1,4 @@
-# Removed Subdomains Report (16,442 total)
+# Removed Subdomains Report (16,461 total)
 # Format: [Parent Domain] -> Removed Subdomains
 
 [000dn.com] (1 removed)
@@ -139,7 +139,7 @@
 [2lyikhpb5bigj64nj7.cyou] (1 removed)
   - 5l4f8bq.2lyikhpb5bigj64nj7.cyou
 
-[2o7.net] (2183 removed)
+[2o7.net] (2182 removed)
   - 032lexusdealers.112.2o7.net
   - 1-2-fly.com.102.122.2o7.net
   - 102.112.2o7.net
@@ -454,7 +454,6 @@
   - brocade.com.102.122.2o7.net
   - bruceclay.112.2o7.net
   - brvknwldgcntrb2bbrvknowledgecenter.112.2o7.net
-  - budget.112.2o7.net
   - buell.com.102.122.2o7.net
   - builderonlinecom.112.2o7.net
   - bulldog.122.2o7.net
@@ -5023,7 +5022,7 @@
 [alpenrose-mode.com] (1 removed)
   - www.alpenrose-mode.com
 
-[amazon-adsystem.com] (206 removed)
+[amazon-adsystem.com] (205 removed)
   - aax-adx.ap-southeast.3px.axp.amazon-adsystem.com
   - aax-adx.eu-west.3px.axp.amazon-adsystem.com
   - aax-adx.us-east.3px.axp.amazon-adsystem.com
@@ -5109,7 +5108,6 @@
   - assoc-msdk-cn.amazon-adsystem.com
   - assoc-msdk-eu.amazon-adsystem.com
   - assoc-msdk-us.amazon-adsystem.com
-  - at-beta.amazon-adsystem.com
   - at-gamma-us-east.amazon-adsystem.com
   - at-us-east.amazon-adsystem.com
   - atfe.amazon-adsystem.com
@@ -5569,10 +5567,6 @@
 [applelounge.com] (1 removed)
   - www.applelounge.com
 
-[appmetrica.yandex.com] (2 removed)
-  - api.appmetrica.yandex.com
-  - impression.appmetrica.yandex.com
-
 [apps.coloros.com] (1 removed)
   - smartcard.apps.coloros.com
 
@@ -5689,6 +5683,9 @@
 
 [avenues-inc.com] (1 removed)
   - www.avenues-inc.com
+
+[avgle.com] (1 removed)
+  - sub2.avgle.com
 
 [avianca.com.data.adobedc.net] (1 removed)
   - data.info.avianca.com.data.adobedc.net
@@ -5947,9 +5944,6 @@
 [brf5235kt5i6vz.cyou] (1 removed)
   - h925j21rm4v755k7y3l8l3.brf5235kt5i6vz.cyou
 
-[briliiantsdate.net] (1 removed)
-  - lngnmd.briliiantsdate.net
-
 [bring-your-device.com] (1 removed)
   - www.bring-your-device.com
 
@@ -6043,6 +6037,9 @@
 
 [camads.net] (1 removed)
   - ifa.camads.net
+
+[camcaps.to] (1 removed)
+  - ps2.camcaps.to
 
 [camdvr.org] (6 removed)
   - 9thballs.camdvr.org
@@ -7570,11 +7567,18 @@
 [creditpromo.com] (1 removed)
   - www.creditpromo.com
 
+[crownpeak.com] (2 removed)
+  - snippet.omm.crownpeak.com
+  - wco.crownpeak.com
+
 [crypto2.bnd-group.com] (1 removed)
   - www.crypto2.bnd-group.com
 
 [csjplatform.com] (1 removed)
   - reward-api.csjplatform.com
+
+[ctrmanager.com] (1 removed)
+  - show.ctrmanager.com
 
 [curalate.com] (2 removed)
   - edge.curalate.com
@@ -8090,6 +8094,9 @@
 
 [driftt.com] (1 removed)
   - js.driftt.com
+
+[dropbooks.tv] (1 removed)
+  - ad.dropbooks.tv
 
 [dtignite.com] (32 removed)
   - clientapi-amer1.dtignite.com
@@ -8908,6 +8915,9 @@
 [fe826y85mh1p2le43l1i2vjww.cyou] (1 removed)
   - nt2q.fe826y85mh1p2le43l1i2vjww.cyou
 
+[feathermc.com] (1 removed)
+  - rybbit.feathermc.com
+
 [feathr.co] (1 removed)
   - cdn.feathr.co
 
@@ -8938,6 +8948,10 @@
 
 [fiqolvmbw4y5ve7itmp4gz7qmf.cyou] (1 removed)
   - 9f3.fiqolvmbw4y5ve7itmp4gz7qmf.cyou
+
+[first-id.fr] (2 removed)
+  - api-v4.prod.first-id.fr
+  - cdn.first-id.fr
 
 [fischerfashion.com] (1 removed)
   - www.fischerfashion.com
@@ -9280,9 +9294,6 @@
 [garageserviceoperation.com] (1 removed)
   - api.garageserviceoperation.com
 
-[gatekeeperapp.net] (1 removed)
-  - www.gatekeeperapp.net
-
 [gatewayinterface.com] (1 removed)
   - analytic.gatewayinterface.com
 
@@ -9526,15 +9537,13 @@
 [go.vitecgroup.com] (1 removed)
   - app.go.vitecgroup.com
 
-[goadserver.com] (11 removed)
+[goadserver.com] (9 removed)
   - ams-rtb.goadserver.com
   - ams.goadserver.com
-  - detroit.goadserver.com
   - dtb.goadserver.com
   - noviclick.goadserver.com
   - reacheffect.goadserver.com
   - rtb.goadserver.com
-  - sb.goadserver.com
   - static.goadserver.com
   - trafficbull.goadserver.com
   - up.goadserver.com
@@ -9911,9 +9920,6 @@
 [gu.cc] (1 removed)
   - mmdancap-ncr.gu.cc
 
-[guidavid.com.br] (1 removed)
-  - gtm.guidavid.com.br
-
 [gukj8k9h8oxi44c.cyou] (1 removed)
   - 4.gukj8k9h8oxi44c.cyou
 
@@ -10059,6 +10065,12 @@
 [holzgluck.de] (1 removed)
   - www.holzgluck.de
 
+[honeybadger.io] (1 removed)
+  - echidna.honeybadger.io
+
+[hookrelay.dev] (1 removed)
+  - horse.hookrelay.dev
+
 [hornycupids.com] (1 removed)
   - www.hornycupids.com
 
@@ -10083,6 +10095,9 @@
 
 [html5-ads.vk-apps.com] (1 removed)
   - prod.html5-ads.vk-apps.com
+
+[humanz.com] (1 removed)
+  - assets.humanz.com
 
 [hy1jf5i4nkymqfnm3tqqg7u.cyou] (1 removed)
   - 3y1r1wu8qqguznl.hy1jf5i4nkymqfnm3tqqg7u.cyou
@@ -10170,9 +10185,10 @@
 [immo-news24.de] (1 removed)
   - mail.immo-news24.de
 
-[impact-ad.jp] (3 removed)
+[impact-ad.jp] (4 removed)
   - ak.impact-ad.jp
   - aw.dw.impact-ad.jp
+  - h.f1.impact-ad.jp
   - img.ll.impact-ad.jp
 
 [impactradius.com] (1 removed)
@@ -10950,6 +10966,9 @@
 [marfeel.com] (2 removed)
   - bc.marfeel.com
   - cosmos.marfeel.com
+
+[marfeelrev.com] (1 removed)
+  - mbid.marfeelrev.com
 
 [marinsm.com] (2 removed)
   - pro.marinsm.com
@@ -11946,7 +11965,7 @@
   - api.omnilocal.ai
   - static.omnilocal.ai
 
-[omtrdc.net] (5913 removed)
+[omtrdc.net] (5912 removed)
   - 1005freshradio.ca.ssl.sc.omtrdc.net
   - 1011bigfm.com.ssl.sc.omtrdc.net
   - 1019rock.ca.ssl.sc.omtrdc.net
@@ -12194,7 +12213,6 @@
   - allianzglobalinvestors-service.ch.ssl.sc.omtrdc.net
   - allianzlife.com.sc.omtrdc.net
   - allianzlife.com.ssl.sc.omtrdc.net
-  - allnipponairwayscolt.tt.omtrdc.net
   - alloyio.com.ssl.sc.omtrdc.net
   - allstate.com.ssl.sc.omtrdc.net
   - allstate.sc.omtrdc.net
@@ -17919,6 +17937,9 @@
 [optimalpeople.fr] (1 removed)
   - analytics.optimalpeople.fr
 
+[optmn.cloud] (1 removed)
+  - cdn.optmn.cloud
+
 [optumads.com] (11 removed)
   - filter-eu.optumads.com
   - filter.optumads.com
@@ -17955,6 +17976,10 @@
 
 [ottera.tv] (1 removed)
   - api-ott-adnet-oan.ottera.tv
+
+[ourdream.ai] (2 removed)
+  - clk.ourdream.ai
+  - core.ourdream.ai
 
 [outonixan.com] (1 removed)
   - www.outonixan.com
@@ -18187,8 +18212,9 @@
 [pi559hyp7l1i67tll1ehmej81vrxtk.cyou] (1 removed)
   - wbq5pzt.pi559hyp7l1i67tll1ehmej81vrxtk.cyou
 
-[piano.io] (1 removed)
+[piano.io] (2 removed)
   - api-esp.piano.io
+  - experience-ap.piano.io
 
 [pichrusa.cfd] (1 removed)
   - bx.pichrusa.cfd
@@ -18318,9 +18344,6 @@
 [premiumimpression.com] (1 removed)
   - tg1.premiumimpression.com
 
-[presscommtech.com] (1 removed)
-  - adv.presscommtech.com
-
 [prf.hn] (7 removed)
   - adobe-creative.prf.hn
   - aos-creative.prf.hn
@@ -18377,7 +18400,8 @@
 [publicidees.com] (1 removed)
   - ad.publicidees.com
 
-[publisher1st.com] (1 removed)
+[publisher1st.com] (2 removed)
+  - mer.publisher1st.com
   - prebid-cache.publisher1st.com
 
 [pulsbiznesu.app] (1 removed)
@@ -18551,6 +18575,9 @@
   - expo.ads.ramsalt.com
   - matomo-cdn-bunny.ramsalt.com
 
+[raysafe.com] (1 removed)
+  - tracking.raysafe.com
+
 [rbp1.ru] (1 removed)
   - www.rbp1.ru
 
@@ -18700,9 +18727,8 @@
 [rr1cbbr7yychgx.cyou] (1 removed)
   - qz4tvlbx1qbtlv.rr1cbbr7yychgx.cyou
 
-[rs6.net] (2 removed)
+[rs6.net] (1 removed)
   - 9ez6jphbb.cc.rs6.net
-  - a.rs6.net
 
 [rsbrjk4ik.com] (1 removed)
   - www.rsbrjk4ik.com
@@ -18781,6 +18807,9 @@
 
 [rudderlabs.com] (1 removed)
   - cdn.rudderlabs.com
+
+[rvapps.io] (1 removed)
+  - ingest.make.rvapps.io
 
 [ryj696m5t9u85b8q7g.cyou] (1 removed)
   - jxexzw.ryj696m5t9u85b8q7g.cyou
@@ -18946,6 +18975,10 @@
   - tracking.service.just.nl
   - www.service.just.nl
 
+[services-prod.nsvcs.net] (2 removed)
+  - cdn-monitor.services-prod.nsvcs.net
+  - ingesteer.services-prod.nsvcs.net
+
 [servitemequipos.cl] (1 removed)
   - www.servitemequipos.cl
 
@@ -18978,6 +19011,12 @@
 
 [sgdmobile.com] (1 removed)
   - track.sgdmobile.com
+
+[sgsnssdk.com] (4 removed)
+  - i-n.sgsnssdk.com
+  - log-tb.sgsnssdk.com
+  - log.sgsnssdk.com
+  - pangolin16.sgsnssdk.com
 
 [sgtm.20bet.com] (1 removed)
   - load.sgtm.20bet.com
@@ -19792,6 +19831,10 @@
 [stsv.brillen.de] (1 removed)
   - load.stsv.brillen.de
 
+[styria.hr] (2 removed)
+  - analytics.styria.hr
+  - traffic.styria.hr
+
 [suavecitoo.org] (1 removed)
   - c4n.suavecitoo.org
 
@@ -19928,6 +19971,9 @@
 [teams-live.com] (1 removed)
   - microsoft.teams-live.com
 
+[techfun.pl] (1 removed)
+  - advmanager.techfun.pl
+
 [telematicsdirect.com] (1 removed)
   - nav.telematicsdirect.com
 
@@ -20004,6 +20050,9 @@
   - login.thetrafficboss.com
   - rtb-useast.thetrafficboss.com
   - xml.thetrafficboss.com
+
+[thingsolver.com] (1 removed)
+  - events.thingsolver.com
 
 [thtadnet.com] (1 removed)
   - a.thtadnet.com
@@ -20185,9 +20234,6 @@
 
 [treehousei.com] (1 removed)
   - mv.treehousei.com
-
-[treesmajestic.com] (1 removed)
-  - www.treesmajestic.com
 
 [trefferchat.com] (1 removed)
   - www.trefferchat.com
@@ -20695,6 +20741,9 @@
 
 [wakan.shop] (1 removed)
   - a8cv.wakan.shop
+
+[wargamings.net] (1 removed)
+  - counter.wargamings.net
 
 [wceqp5pcyg3mjynr662uv1o.cyou] (1 removed)
   - e99on67498rlkzf.wceqp5pcyg3mjynr662uv1o.cyou
