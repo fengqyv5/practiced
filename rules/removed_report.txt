@@ -1,4 +1,4 @@
-# Removed Subdomains Report (16,461 total)
+# Removed Subdomains Report (16,695 total)
 # Format: [Parent Domain] -> Removed Subdomains
 
 [000dn.com] (1 removed)
@@ -108,6 +108,9 @@
 
 [22cr89c3zcfmn7.cyou] (1 removed)
   - l.22cr89c3zcfmn7.cyou
+
+[234doo.com] (1 removed)
+  - cdn.234doo.com
 
 [24-fahrradladen.com] (1 removed)
   - www.24-fahrradladen.com
@@ -2921,6 +2924,9 @@
 [accesstra.de] (1 removed)
   - imp.accesstra.de
 
+[actirise.com] (1 removed)
+  - ad.actirise.com
+
 [activisionnews.com] (1 removed)
   - www.activisionnews.com
 
@@ -4396,6 +4402,9 @@
 [adara.com] (1 removed)
   - js.adara.com
 
+[adbility-online.com] (1 removed)
+  - ads.adbility-online.com
+
 [adbonus.com] (2 removed)
   - adserv.adbonus.com
   - www.adbonus.com
@@ -4404,6 +4413,13 @@
   - rtb-eu-v4.adconclave.com
   - static.adconclave.com
   - xml.adconclave.com
+
+[adconflux.com] (5 removed)
+  - rtb-eu-v4.adconflux.com
+  - rtb-eu.adconflux.com
+  - rtb-useast-v4.adconflux.com
+  - rtb-useast.adconflux.com
+  - xml-v4.adconflux.com
 
 [addfreecounter.com] (1 removed)
   - www.addfreecounter.com
@@ -4429,6 +4445,11 @@
 [adeptmind.ai] (1 removed)
   - raven.adeptmind.ai
 
+[aderbid.co] (3 removed)
+  - filter.aderbid.co
+  - xml-eu-v4.aderbid.co
+  - xml-v4.aderbid.co
+
 [aderserve.com] (1 removed)
   - analytics.aderserve.com
 
@@ -4447,6 +4468,9 @@
 [adfox.ru] (2 removed)
   - ads.adfox.ru
   - banners.adfox.ru
+
+[adframesrc.com] (1 removed)
+  - s.adframesrc.com
 
 [adgaterewards.com] (2 removed)
   - clk.adgaterewards.com
@@ -4495,6 +4519,9 @@
   - rtb-useast.adksrv.com
   - static-rtb.adksrv.com
 
+[adloader.com] (1 removed)
+  - www.adloader.com
+
 [admarketplace.net.akadns.net] (1 removed)
   - adlanding.admarketplace.net.akadns.net
 
@@ -4510,6 +4537,16 @@
 [adnatus.com] (2 removed)
   - analytics.adnatus.com
   - trackers.adnatus.com
+
+[adnexusmarketing.com] (8 removed)
+  - filter-eu.adnexusmarketing.com
+  - filter.adnexusmarketing.com
+  - rtb-useast-v4.adnexusmarketing.com
+  - static.adnexusmarketing.com
+  - xml-eu-v4.adnexusmarketing.com
+  - xml-eu.adnexusmarketing.com
+  - xml-v4.adnexusmarketing.com
+  - xml.adnexusmarketing.com
 
 [adnuro.com] (1 removed)
   - www.adnuro.com
@@ -4554,6 +4591,32 @@
 
 [adone.com] (1 removed)
   - ads.adone.com
+
+[adoptimix.com] (12 removed)
+  - filter-eu.adoptimix.com
+  - filter.adoptimix.com
+  - rtb-apac-v4.adoptimix.com
+  - rtb-eu-v4.adoptimix.com
+  - rtb-eu.adoptimix.com
+  - rtb-useast-v4.adoptimix.com
+  - rtb-useast.adoptimix.com
+  - rtb-uswest-v4.adoptimix.com
+  - xml-eu-v4.adoptimix.com
+  - xml-eu.adoptimix.com
+  - xml-v4.adoptimix.com
+  - xml.adoptimix.com
+
+[adora.network] (10 removed)
+  - filter.adora.network
+  - rtb-eu-v4.adora.network
+  - rtb-eu.adora.network
+  - rtb-useast-v4.adora.network
+  - rtb-useast.adora.network
+  - static.adora.network
+  - xml-eu-v4.adora.network
+  - xml-eu.adora.network
+  - xml-v4.adora.network
+  - xml.adora.network
 
 [adpix.online] (2 removed)
   - rtb2-useast.adpix.online
@@ -4609,8 +4672,23 @@
 [ads.newsdigest.jp] (1 removed)
   - api.ads.newsdigest.jp
 
+[ads.ramsalt.com] (2 removed)
+  - canariajournalen.ads.ramsalt.com
+  - expo.ads.ramsalt.com
+
 [ads.warnerbros.com] (1 removed)
   - ng3.ads.warnerbros.com
+
+[adsaay.com] (9 removed)
+  - filter-eu.adsaay.com
+  - filter.adsaay.com
+  - login.adsaay.com
+  - rtb-eu-v4.adsaay.com
+  - rtb-useast-v4.adsaay.com
+  - xml-eu-v4.adsaay.com
+  - xml-eu.adsaay.com
+  - xml-v4.adsaay.com
+  - xml.adsaay.com
 
 [adsafeprotected.com] (60 removed)
   - appvast.adsafeprotected.com
@@ -4674,14 +4752,24 @@
   - wrapper-cdn.adsafeprotected.com
   - wrapper-vast.adsafeprotected.com
 
-[adsafety.net] (7 removed)
+[adsafety.net] (17 removed)
   - cm.adsafety.net
+  - concheck.adsafety.net
+  - ctx.adsafety.net
+  - geo-weather.adsafety.net
+  - reporting-stvde.adsafety.net
+  - tags-dev.adsafety.net
+  - tags1.adsafety.net
+  - tags11.adsafety.net
+  - tags12.adsafety.net
+  - tags2.adsafety.net
   - tracking-i1.adsafety.net
   - tracking-i2.adsafety.net
   - tracking-i3.adsafety.net
   - tracking-i7.adsafety.net
   - tracking-stvde.adsafety.net
   - tracking.adsafety.net
+  - venc-dev.adsafety.net
 
 [adsailor.com] (6 removed)
   - filter-eu.adsailor.com
@@ -4715,6 +4803,9 @@
 
 [adskit.juno.alexa.amazon.dev] (1 removed)
   - cdn.prod.adskit.juno.alexa.amazon.dev
+
+[adsmedia.ro] (1 removed)
+  - ads.adsmedia.ro
 
 [adsmovil.com] (1 removed)
   - atr.adsmovil.com
@@ -4823,11 +4914,24 @@
 [adverterenzeeland.nl] (1 removed)
   - www.adverterenzeeland.nl
 
+[advertoix.com] (7 removed)
+  - filter-eu.advertoix.com
+  - filter.advertoix.com
+  - login.advertoix.com
+  - xml-eu-v4.advertoix.com
+  - xml-eu.advertoix.com
+  - xml-v4.advertoix.com
+  - xml.advertoix.com
+
 [advrstcdn.com] (1 removed)
   - adserver.advrstcdn.com
 
 [advtraining-ads.it] (1 removed)
   - www.advtraining-ads.it
+
+[adwiser.kr] (2 removed)
+  - ad.adwiser.kr
+  - ad.api.adwiser.kr
 
 [adx.io] (2 removed)
   - d.adx.io
@@ -4955,12 +5059,13 @@
 [aieic.com] (1 removed)
   - track.aieic.com
 
-[aimatch.com] (24 removed)
+[aimatch.com] (25 removed)
   - apl-ia.aimatch.com
   - bclays-ads.aimatch.com
   - cent-ia.aimatch.com
   - cnc1-ads.aimatch.com
   - content.aimatch.com
+  - crtl.aimatch.com
   - csfd-ads.aimatch.com
   - dgan-ads.aimatch.com
   - emssas-ia.aimatch.com
@@ -4980,6 +5085,10 @@
   - tngciveneup-ads.aimatch.com
   - tnggobvaeu-ia.aimatch.com
   - vlm-ads.aimatch.com
+
+[aimedads.com] (2 removed)
+  - code.aimedads.com
+  - vast.aimedads.com
 
 [airfind.com] (1 removed)
   - api.airfind.com
@@ -5501,7 +5610,7 @@
 [anime-go.cc] (1 removed)
   - stats.anime-go.cc
 
-[aniview.com] (25 removed)
+[aniview.com] (26 removed)
   - go1.aniview.com
   - gov.aniview.com
   - gssaiad.aniview.com
@@ -5516,6 +5625,7 @@
   - sdk-log.aniview.com
   - sync.aniview.com
   - tg1.aniview.com
+  - track-sc-main-was.aniview.com
   - track.aniview.com
   - track1.aniview.com
   - track4.aniview.com
@@ -5560,6 +5670,9 @@
 
 [appfolio-analytics.com] (1 removed)
   - tenant-content.apm.appfolio-analytics.com
+
+[appgrowth.com] (1 removed)
+  - creative-cdn.appgrowth.com
 
 [appkee.cz] (1 removed)
   - partneri.appkee.cz
@@ -5696,6 +5809,21 @@
 [awin1.com] (1 removed)
   - a1.awin1.com
 
+[axiombid.com] (13 removed)
+  - filter-eu.axiombid.com
+  - filter.axiombid.com
+  - login.axiombid.com
+  - rtb-apac-v4.axiombid.com
+  - rtb-eu-v4.axiombid.com
+  - rtb-eu.axiombid.com
+  - rtb-useast-v4.axiombid.com
+  - rtb-useast.axiombid.com
+  - rtb-uswest-v4.axiombid.com
+  - xml-eu-v4.axiombid.com
+  - xml-eu.axiombid.com
+  - xml-v4.axiombid.com
+  - xml.axiombid.com
+
 [azerion.com] (2 removed)
   - jsc.native.azerion.com
   - stats.fms.azerion.com
@@ -5767,6 +5895,9 @@
   - live-tag.bannersnack.com
   - stats.bannersnack.com
 
+[bannerwise.io] (1 removed)
+  - ads.bannerwise.io
+
 [barcelona-backlinks.es] (2 removed)
   - static.barcelona-backlinks.es
   - xml-v4.barcelona-backlinks.es
@@ -5827,6 +5958,9 @@
   - www.bfc-mp.caisse-epargne.fr
   - www.tr.bfc-mp.caisse-epargne.fr
 
+[bidfluence.com] (1 removed)
+  - go.bidfluence.com
+
 [bidiology.com] (1 removed)
   - xml.bidiology.com
 
@@ -5842,6 +5976,9 @@
 
 [bidtoolads.com] (1 removed)
   - c.bidtoolads.com
+
+[bigapis.net] (1 removed)
+  - adserver3.bigapis.net
 
 [bikeproshops.com] (1 removed)
   - www.bikeproshops.com
@@ -5882,6 +6019,12 @@
 [bluexad.ai] (2 removed)
   - adx-track.bluexad.ai
   - track.bluexad.ai
+
+[blutonic.net] (4 removed)
+  - cpm.blutonic.net
+  - rtb-apac-v4.blutonic.net
+  - rtb-useast-v4.blutonic.net
+  - rtb-uswest-v4.blutonic.net
 
 [blvomohbmlx4egru.cyou] (1 removed)
   - pz27.blvomohbmlx4egru.cyou
@@ -6063,6 +6206,9 @@
 
 [cappu-vt-prod-vairports-matomo01.dcsrv.eu] (1 removed)
   - matomo.cappu-vt-prod-vairports-matomo01.dcsrv.eu
+
+[caramel.am] (1 removed)
+  - ads.caramel.am
 
 [carasexe.com] (1 removed)
   - promo.carasexe.com
@@ -7358,6 +7504,17 @@
   - cdn.clicktale.net
   - s.clicktale.net
 
+[clickvoraads.com] (6 removed)
+  - filter-eu.clickvoraads.com
+  - filter.clickvoraads.com
+  - static.clickvoraads.com
+  - xml-eu-v4.clickvoraads.com
+  - xml-v4.clickvoraads.com
+  - xml.clickvoraads.com
+
+[clickwhore.com] (1 removed)
+  - go.clickwhore.com
+
 [clients.dualentry.com] (1 removed)
   - www.clients.dualentry.com
 
@@ -7531,6 +7688,22 @@
 
 [coralsands.xyz] (1 removed)
   - go.coralsands.xyz
+
+[cordlessmedia.com] (1 removed)
+  - ads.cordlessmedia.com
+
+[cortexbid.com] (11 removed)
+  - filter-eu.cortexbid.com
+  - filter.cortexbid.com
+  - rtb-apac-v4.cortexbid.com
+  - rtb-eu-v4.cortexbid.com
+  - rtb-eu.cortexbid.com
+  - rtb-useast-v4.cortexbid.com
+  - rtb-useast.cortexbid.com
+  - rtb-uswest-v4.cortexbid.com
+  - xml-eu-v4.cortexbid.com
+  - xml-v4.cortexbid.com
+  - xml.cortexbid.com
 
 [costext.com] (1 removed)
   - www.costext.com
@@ -7807,6 +7980,9 @@
 [deskbabes.com] (1 removed)
   - clicks.deskbabes.com
 
+[destinationtravelnetwork.com] (1 removed)
+  - marketing.destinationtravelnetwork.com
+
 [deutsches-gut.de] (1 removed)
   - www.deutsches-gut.de
 
@@ -7829,11 +8005,19 @@
 [dkonto.pl] (1 removed)
   - kopora2.dkonto.pl
 
+[dlserve.ai] (2 removed)
+  - xml-v4.dlserve.ai
+  - xml.dlserve.ai
+
 [dmdi.pl] (1 removed)
   - pixel.dmdi.pl
 
 [dmpcounter.com] (1 removed)
   - cdn.dmpcounter.com
+
+[dns-finder.com] (2 removed)
+  - ab.dns-finder.com
+  - bt.dns-finder.com
 
 [doctruyencotich.vn] (1 removed)
   - search.doctruyencotich.vn
@@ -8546,6 +8730,9 @@
 
 [erdev5.eulerian.io] (1 removed)
   - www.erdev5.eulerian.io
+
+[erohub.com] (1 removed)
+  - ads.erohub.com
 
 [estand.jp] (1 removed)
   - log.estand.jp
@@ -9294,6 +9481,9 @@
 [garageserviceoperation.com] (1 removed)
   - api.garageserviceoperation.com
 
+[gatekeeperapp.net] (1 removed)
+  - www.gatekeeperapp.net
+
 [gatewayinterface.com] (1 removed)
   - analytic.gatewayinterface.com
 
@@ -9452,12 +9642,15 @@
 [getloan.com] (1 removed)
   - www.getloan.com
 
-[getpublica.com] (9 removed)
+[getpublica.com] (12 removed)
   - admedia.getpublica.com
   - pblog-vmap.getpublica.com
+  - pbs-au.getpublica.com
   - pbs-eu-r0.getpublica.com
   - pbs-eu.getpublica.com
   - pbs-jp-r0.getpublica.com
+  - pbs-jp.getpublica.com
+  - pbs-us-r0.getpublica.com
   - pbs-us-r1.getpublica.com
   - prebid-log.getpublica.com
   - sync.getpublica.com
@@ -9477,6 +9670,9 @@
 
 [ghlp5h7y28qbq74oq.cyou] (1 removed)
   - 8imo7.ghlp5h7y28qbq74oq.cyou
+
+[gigdnetwork.com] (1 removed)
+  - www.gigdnetwork.com
 
 [giie442f4bg6yxzihlcyyovvjmw.cyou] (1 removed)
   - ktmk.giie442f4bg6yxzihlcyyovvjmw.cyou
@@ -10004,6 +10200,9 @@
   - go.hartnessintl.com
   - www.hartnessintl.com
 
+[hashing.win] (1 removed)
+  - www.hashing.win
+
 [hautboyhellen.com] (1 removed)
   - iv.hautboyhellen.com
 
@@ -10204,6 +10403,9 @@
   - c.coil.indeedmom.com
   - stg.coil.indeedmom.com
 
+[index.digital] (1 removed)
+  - wl-pixel.index.digital
+
 [infinitcenter.com] (1 removed)
   - www.infinitcenter.com
 
@@ -10336,6 +10538,12 @@
 [iovation.com] (1 removed)
   - admin.iovation.com
 
+[iplexad.com] (4 removed)
+  - filter-eu.iplexad.com
+  - filter.iplexad.com
+  - xml-eu.iplexad.com
+  - xml.iplexad.com
+
 [ipromote.com] (12 removed)
   - iad1.ipromote.com
   - iad2.ipromote.com
@@ -10373,6 +10581,25 @@
 
 [ironyporno.com] (1 removed)
   - bkprmw.ironyporno.com
+
+[isnssdk.com] (17 removed)
+  - dm.isnssdk.com
+  - h5.isnssdk.com
+  - hotapi-va.isnssdk.com
+  - i.isnssdk.com
+  - i16-tb.isnssdk.com
+  - ichannel.isnssdk.com
+  - imapi-sg.isnssdk.com
+  - log-mva.isnssdk.com
+  - log-tb.isnssdk.com
+  - log.isnssdk.com
+  - mon.isnssdk.com
+  - monitor.isnssdk.com
+  - open.isnssdk.com
+  - pangolin16.isnssdk.com
+  - rtlog.isnssdk.com
+  - tnc16-alisg.isnssdk.com
+  - tnc16-useast1a.isnssdk.com
 
 [isoroms.com] (1 removed)
   - gta-5-11.isoroms.com
@@ -10514,6 +10741,9 @@
 
 [kaibutik.com] (1 removed)
   - www.kaibutik.com
+
+[kaizclick.com] (1 removed)
+  - sp.kaizclick.com
 
 [kampyle.com] (5 removed)
   - api-usent.kampyle.com
@@ -11131,6 +11361,9 @@
 [mastertag.fr] (1 removed)
   - www.mastertag.fr
 
+[match2one.com] (1 removed)
+  - ss.match2one.com
+
 [matchads.net] (2 removed)
   - ctx.matchads.net
   - static.matchads.net
@@ -11574,6 +11807,19 @@
 [nas.nct.vn] (1 removed)
   - api.nas.nct.vn
 
+[nasmob.com] (1 removed)
+  - cdnet.nasmob.com
+
+[nasrev.com] (8 removed)
+  - cpm.nasrev.com
+  - login.nasrev.com
+  - rtb-apac-v4.nasrev.com
+  - rtb-eu-v4.nasrev.com
+  - rtb-eu.nasrev.com
+  - rtb-useast-v4.nasrev.com
+  - rtb-useast.nasrev.com
+  - static.nasrev.com
+
 [native123.com] (1 removed)
   - sdk.native123.com
 
@@ -11703,6 +11949,9 @@
 [newbetakey.com] (1 removed)
   - prodownload.newbetakey.com
 
+[newdreamglobal.com] (1 removed)
+  - tags.newdreamglobal.com
+
 [newnorth.net] (1 removed)
   - www.newnorth.net
 
@@ -11730,6 +11979,9 @@
 
 [newvaluetool.de] (1 removed)
   - track2.newvaluetool.de
+
+[nexstardigital.com] (1 removed)
+  - axp.nexstardigital.com
 
 [nextleveltracking.eu] (1 removed)
   - tag.nextleveltracking.eu
@@ -11775,6 +12027,9 @@
 
 [nrywfw6ikuvy8w.cyou] (1 removed)
   - ttz.nrywfw6ikuvy8w.cyou
+
+[nsightful.com] (1 removed)
+  - marketing.nsightful.com
 
 [nu7c57gn2hhlkooucvx5wr8l15z.cyou] (1 removed)
   - thbfylh8zkfuf.nu7c57gn2hhlkooucvx5wr8l15z.cyou
@@ -17891,6 +18146,10 @@
 [onlyxnude.com] (1 removed)
   - free.onlyxnude.com
 
+[onprospects.com] (2 removed)
+  - adserver.dsp.onprospects.com
+  - pixel.onprospects.com
+
 [onthe.io] (3 removed)
   - cdn.onthe.io
   - i.onthe.io
@@ -17905,18 +18164,15 @@
 [oortstorages.com] (1 removed)
   - adolfoqsalondmacha.standard.us-east-1.oortstorages.com
 
-[op-mobile.opera.com] (14 removed)
+[op-mobile.opera.com] (11 removed)
   - ads-config.op-mobile.opera.com
   - ams-ads.op-mobile.opera.com
   - api-a.op-mobile.opera.com
-  - cdn-af.op-mobile.opera.com
   - dl-adx.op-mobile.opera.com
   - dot-a.op-mobile.opera.com
   - news-af.op-mobile.opera.com
   - pps-log.op-mobile.opera.com
-  - pps-token.op-mobile.opera.com
   - px-adx.geo2.op-mobile.opera.com
-  - res-odx.op-mobile.opera.com
   - s-adx.geo2.op-mobile.opera.com
   - s-adx.op-mobile.opera.com
   - t-odx.op-mobile.opera.com
@@ -17977,6 +18233,13 @@
 [ottera.tv] (1 removed)
   - api-ott-adnet-oan.ottera.tv
 
+[oupeng.com] (5 removed)
+  - cp.oupeng.com
+  - max-files.oupeng.com
+  - oumax.oupeng.com
+  - startup.oupeng.com
+  - turbo2sdk-push.oupeng.com
+
 [ourdream.ai] (2 removed)
   - clk.ourdream.ai
   - core.ourdream.ai
@@ -18014,6 +18277,12 @@
 
 [p7pcjz29wf84h3ukz.cyou] (1 removed)
   - gopeebw.p7pcjz29wf84h3ukz.cyou
+
+[paddlewaver.com] (4 removed)
+  - login.paddlewaver.com
+  - static.paddlewaver.com
+  - track.paddlewaver.com
+  - xml-v4.paddlewaver.com
 
 [panet.org] (1 removed)
   - revive.panet.org
@@ -18212,9 +18481,10 @@
 [pi559hyp7l1i67tll1ehmej81vrxtk.cyou] (1 removed)
   - wbq5pzt.pi559hyp7l1i67tll1ehmej81vrxtk.cyou
 
-[piano.io] (2 removed)
+[piano.io] (3 removed)
   - api-esp.piano.io
   - experience-ap.piano.io
+  - experience-eu.piano.io
 
 [pichrusa.cfd] (1 removed)
   - bx.pichrusa.cfd
@@ -18228,6 +18498,9 @@
 
 [piwik.zici.fr] (1 removed)
   - www.piwik.zici.fr
+
+[piximedia.fr] (1 removed)
+  - broadcast.piximedia.fr
 
 [placed.com] (1 removed)
   - api.placed.com
@@ -18253,12 +18526,11 @@
 [playground.xyz] (1 removed)
   - ads.playground.xyz
 
-[playitviral.com] (2 removed)
-  - castify-trk.playitviral.com
-  - trk.playitviral.com
-
 [pm4f6lilob5wu172thyt6jb.cyou] (1 removed)
   - zguj867pwxfn1.pm4f6lilob5wu172thyt6jb.cyou
+
+[pmsrv.co] (1 removed)
+  - analytics.pmsrv.co
 
 [pmwzuf567glojz.cyou] (1 removed)
   - xjx65c.pmwzuf567glojz.cyou
@@ -18304,6 +18576,11 @@
   - media9.popmarker.com
   - pagetracking.popmarker.com
 
+[poprtb.pro] (3 removed)
+  - filter.poprtb.pro
+  - login.poprtb.pro
+  - xml.poprtb.pro
+
 [poptm.com] (1 removed)
   - push.poptm.com
 
@@ -18316,12 +18593,11 @@
 [postrelease.com.akadns.net] (1 removed)
   - jadserve.postrelease.com.akadns.net
 
+[powerinboxedge.com] (1 removed)
+  - cdn.powerinboxedge.com
+
 [powers-electric.com] (1 removed)
   - www.powers-electric.com
-
-[powvideo.net] (2 removed)
-  - bontent.powvideo.net
-  - tontent.powvideo.net
 
 [poyobfz1i6kpgxcv6t92ux32.cyou] (1 removed)
   - ybc.poyobfz1i6kpgxcv6t92ux32.cyou
@@ -18343,6 +18619,9 @@
 
 [premiumimpression.com] (1 removed)
   - tg1.premiumimpression.com
+
+[presscommtech.com] (1 removed)
+  - adv.presscommtech.com
 
 [prf.hn] (7 removed)
   - adobe-creative.prf.hn
@@ -18415,6 +18694,9 @@
 
 [pureadsltd.com] (1 removed)
   - rtb-useast.pureadsltd.com
+
+[pushground.com] (1 removed)
+  - pixel.pushground.com
 
 [pushnative.com] (1 removed)
   - go.pushnative.com
@@ -18570,10 +18852,8 @@
   - static.rain.ad
   - xml-v4.rain.ad
 
-[ramsalt.com] (3 removed)
-  - canariajournalen.ads.ramsalt.com
-  - expo.ads.ramsalt.com
-  - matomo-cdn-bunny.ramsalt.com
+[raptivecdn.com] (1 removed)
+  - bd.raptivecdn.com
 
 [raysafe.com] (1 removed)
   - tracking.raysafe.com
@@ -18633,6 +18913,16 @@
   - measure.refinery89.com
   - pbjs-analytics.refinery89.com
   - tags.refinery89.com
+
+[regalrisemedia.com] (8 removed)
+  - filter-eu.regalrisemedia.com
+  - filter.regalrisemedia.com
+  - login.regalrisemedia.com
+  - static.regalrisemedia.com
+  - xml-eu-v4.regalrisemedia.com
+  - xml-eu.regalrisemedia.com
+  - xml-v4.regalrisemedia.com
+  - xml.regalrisemedia.com
 
 [reklam3.net] (1 removed)
   - www.reklam3.net
@@ -18711,6 +19001,11 @@
 [rnfuv16693q946m.cyou] (1 removed)
   - f.rnfuv16693q946m.cyou
 
+[rogersmedia.com] (3 removed)
+  - analytics.rogersmedia.com
+  - om.rogersmedia.com
+  - oms.rogersmedia.com
+
 [roistat.com] (2 removed)
   - cllctr.roistat.com
   - collector.roistat.com
@@ -18750,6 +19045,15 @@
   - xml-eu.rtbmedweb.com
   - xml-v4.rtbmedweb.com
   - xml.rtbmedweb.com
+
+[rtbyield.com] (7 removed)
+  - filter.rtbyield.com
+  - rtb-apac-v4.rtbyield.com
+  - rtb-eu-v4.rtbyield.com
+  - rtb-eu.rtbyield.com
+  - rtb-useast-v4.rtbyield.com
+  - rtb-useast.rtbyield.com
+  - xml-v4.rtbyield.com
 
 [rubiconproject.com] (49 removed)
   - ads-dev0.rubiconproject.com
@@ -18802,8 +19106,10 @@
   - video-ads.rubiconproject.com
   - video-outstream.rubiconproject.com
 
-[rubiconproject.com.edgekey.net] (1 removed)
+[rubiconproject.com.edgekey.net] (3 removed)
   - eus.rubiconproject.com.edgekey.net
+  - link.rubiconproject.com.edgekey.net
+  - multiformat.rubiconproject.com.edgekey.net
 
 [rudderlabs.com] (1 removed)
   - cdn.rudderlabs.com
@@ -18843,6 +19149,17 @@
 
 [saleworkshopequip.com] (1 removed)
   - www.saleworkshopequip.com
+
+[santaads.com] (9 removed)
+  - filter.santaads.com
+  - rtb-eu-v4.santaads.com
+  - rtb-eu.santaads.com
+  - rtb-useast-v4.santaads.com
+  - rtb-useast.santaads.com
+  - rtb-uswest-v4.santaads.com
+  - static.santaads.com
+  - xml-v4.santaads.com
+  - xml.santaads.com
 
 [saudemutuo.com] (1 removed)
   - server.saudemutuo.com
@@ -19336,13 +19653,14 @@
   - t.singular.net
   - web-sdk-cdn.singular.net
 
-[sitescout.com] (6 removed)
+[sitescout.com] (7 removed)
   - pixel-a.sitescout.com
   - pixel-sync.sitescout.com
   - pixel.sitescout.com
   - vast-errors-l1n.sitescout.com
   - vast-errors-p2e.sitescout.com
   - vast-errors-p2w.sitescout.com
+  - wl-pixel.sitescout.com
 
 [sitewit.com] (1 removed)
   - analytics.sitewit.com
@@ -19883,6 +20201,9 @@
 [swype3-rtbix.top] (1 removed)
   - pixel-eu.swype3-rtbix.top
 
+[sxk9m8x.cn] (1 removed)
+  - www.sxk9m8x.cn
+
 [symplr.de] (1 removed)
   - cockpit.symplr.de
 
@@ -20250,6 +20571,9 @@
 [tropicalsummer.xyz] (1 removed)
   - redir.tropicalsummer.xyz
 
+[truedata.co] (1 removed)
+  - e.truedata.co
+
 [trustcnt.online] (1 removed)
   - a.trustcnt.online
 
@@ -20392,6 +20716,13 @@
   - other.upqzfile.com
   - video.upqzfile.com
 
+[upremium.asia] (5 removed)
+  - cpm.upremium.asia
+  - delivery.upremium.asia
+  - login.upremium.asia
+  - rtb-eu-v4.upremium.asia
+  - rtb-useast-v4.upremium.asia
+
 [upscore.com] (3 removed)
   - files.upscore.com
   - hit-error.upscore.com
@@ -20406,7 +20737,7 @@
 [ur5tyhny69q53nntcz.cyou] (1 removed)
   - 8nqp2.ur5tyhny69q53nntcz.cyou
 
-[urbanairship.com] (57 removed)
+[urbanairship.com] (56 removed)
   - boxoffice.urbanairship.com
   - c00001-dl.urbanairship.com
   - c00028-dl.urbanairship.com
@@ -20428,7 +20759,6 @@
   - c00157-dl.urbanairship.com
   - c00158-dl.urbanairship.com
   - c00162-dl.urbanairship.com
-  - c00168-dl.urbanairship.com
   - c00178-dl.urbanairship.com
   - c00186-dl.urbanairship.com
   - c00191-dl.urbanairship.com
@@ -20609,6 +20939,9 @@
 [vidaxl.pl] (1 removed)
   - metrics.vidaxl.pl
 
+[video-mech.ru] (1 removed)
+  - ad.video-mech.ru
+
 [video.intl.xiaomi.com] (1 removed)
   - ru.video.intl.xiaomi.com
 
@@ -20759,6 +21092,9 @@
 
 [web1337.net] (1 removed)
   - appleid.web1337.net
+
+[web2media.sk] (1 removed)
+  - turbo.web2media.sk
 
 [web3000.co.uk] (1 removed)
   - www.web3000.co.uk
@@ -21173,6 +21509,10 @@
 [x8v3hc324z7514.cyou] (1 removed)
   - 33he4tb58lyxpmruzvxj3x2yx.x8v3hc324z7514.cyou
 
+[xaprio.com] (2 removed)
+  - cpm.xaprio.com
+  - dsp-api.xaprio.com
+
 [xb16ehrpkc5pfcify6hqx.cyou] (1 removed)
   - 33c72m46g9rv9v3g8t.xb16ehrpkc5pfcify6hqx.cyou
 
@@ -21223,6 +21563,12 @@
 
 [xtds3.com] (1 removed)
   - s.xtds3.com
+
+[xtendad.com] (4 removed)
+  - filter-eu.xtendad.com
+  - filter.xtendad.com
+  - xml-eu.xtendad.com
+  - xml.xtendad.com
 
 [xtremepush.com] (2 removed)
   - api.xtremepush.com
@@ -21310,11 +21656,27 @@
 [yh37cujxy185klop75izykm62.cyou] (1 removed)
   - k3l4ttm1.yh37cujxy185klop75izykm62.cyou
 
+[yhcu.cn] (1 removed)
+  - www.yhcu.cn
+
 [yidu.cc] (1 removed)
   - bd1.yidu.cc
 
 [yieldmanager.edgesuite.net] (1 removed)
   - content.yieldmanager.edgesuite.net
+
+[yieldoz.com] (11 removed)
+  - filter-eu.yieldoz.com
+  - filter.yieldoz.com
+  - rtb-apac-v4.yieldoz.com
+  - rtb-eu-v4.yieldoz.com
+  - rtb-eu.yieldoz.com
+  - rtb-useast-v4.yieldoz.com
+  - rtb-useast.yieldoz.com
+  - rtb-uswest-v4.yieldoz.com
+  - xml-eu-v4.yieldoz.com
+  - xml-v4.yieldoz.com
+  - xml.yieldoz.com
 
 [yieldwrapper.com] (1 removed)
   - cdn.yieldwrapper.com
