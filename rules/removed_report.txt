@@ -1,4 +1,4 @@
-# Removed Subdomains Report (16,695 total)
+# Removed Subdomains Report (16,704 total)
 # Format: [Parent Domain] -> Removed Subdomains
 
 [000dn.com] (1 removed)
@@ -2920,6 +2920,9 @@
 
 [acadv.net] (1 removed)
   - live.acadv.net
+
+[accessdomain.com] (1 removed)
+  - ad2.839.mwp.accessdomain.com
 
 [accesstra.de] (1 removed)
   - imp.accesstra.de
@@ -6262,7 +6265,7 @@
 [cdert34.com] (1 removed)
   - www.cdert34.com
 
-[cdn.optimizely.com] (1086 removed)
+[cdn.optimizely.com] (1087 removed)
   - a10083930701.cdn.optimizely.com
   - a1010542634.cdn.optimizely.com
   - a10135402646.cdn.optimizely.com
@@ -6870,6 +6873,7 @@
   - a25785590076.cdn.optimizely.com
   - a25789930096.cdn.optimizely.com
   - a2584630052.cdn.optimizely.com
+  - a25852590293.cdn.optimizely.com
   - a25873760268.cdn.optimizely.com
   - a25879780104.cdn.optimizely.com
   - a25928950468.cdn.optimizely.com
@@ -7426,9 +7430,6 @@
 [cj.com] (1 removed)
   - affiliatepluginintegration.cj.com
 
-[cjkassociates.co.in] (1 removed)
-  - www.cjkassociates.co.in
-
 [ck99n4uvwmi73uu.cyou] (1 removed)
   - byoeg.ck99n4uvwmi73uu.cyou
 
@@ -7907,9 +7908,6 @@
 
 [data.ion-products.com] (1 removed)
   - load.data.ion-products.com
-
-[data.kabirfashions.com] (1 removed)
-  - www.data.kabirfashions.com
 
 [data.lafermeauxcrocodiles.com] (1 removed)
   - load.data.lafermeauxcrocodiles.com
@@ -9216,6 +9214,9 @@
 [fpqzqrw4fjoor2lqiny3l.cyou] (1 removed)
   - 82rvpn.fpqzqrw4fjoor2lqiny3l.cyou
 
+[fr-casea.fr] (1 removed)
+  - www.fr-casea.fr
+
 [fr.data.adobedc.net] (2 removed)
   - eurosport.fr.data.adobedc.net
   - footlocker.fr.data.adobedc.net
@@ -9294,7 +9295,7 @@
 [fvluyczy4t2mtloqblry.cyou] (1 removed)
   - eeby8ge5n69.fvluyczy4t2mtloqblry.cyou
 
-[fwmrm.net] (137 removed)
+[fwmrm.net] (138 removed)
   - 1b656c.v.fwmrm.net
   - 1f2e7.v.fwmrm.net
   - 2356e.v.fwmrm.net
@@ -9385,6 +9386,7 @@
   - 82b2b.v.fwmrm.net
   - 82b3a.v.fwmrm.net
   - 82b63.v.fwmrm.net
+  - 82b67.v.fwmrm.net
   - 82c6e.v.fwmrm.net
   - 82e08.v.fwmrm.net
   - 82e12.v.fwmrm.net
@@ -11033,8 +11035,29 @@
 [livemz.com] (1 removed)
   - www.livemz.com
 
-[livetech.shopee.com.mx] (1 removed)
-  - data-rep.livetech.shopee.com.mx
+[livetech.shopee.co.id] (1 removed)
+  - data-rep.livetech.shopee.co.id
+
+[livetech.shopee.co.th] (1 removed)
+  - data-rep.livetech.shopee.co.th
+
+[livetech.shopee.com.br] (1 removed)
+  - data-rep.livetech.shopee.com.br
+
+[livetech.shopee.com.my] (1 removed)
+  - data-rep.livetech.shopee.com.my
+
+[livetech.shopee.ph] (1 removed)
+  - data-rep.livetech.shopee.ph
+
+[livetech.shopee.sg] (1 removed)
+  - data-rep.livetech.shopee.sg
+
+[livetech.shopee.tw] (1 removed)
+  - data-rep.livetech.shopee.tw
+
+[livetech.shopee.vn] (1 removed)
+  - data-rep.livetech.shopee.vn
 
 [ll51v9eyyi2npo.cyou] (1 removed)
   - p5r6bvm.ll51v9eyyi2npo.cyou
@@ -11921,12 +11944,6 @@
 [nebula-collector.huawei.com] (1 removed)
   - eu-1.nebula-collector.huawei.com
 
-[net.jumia.ci] (1 removed)
-  - marketing.net.jumia.ci
-
-[net.jumia.com.eg] (1 removed)
-  - marketing.net.jumia.com.eg
-
 [netcoresmartech.com] (3 removed)
   - cdnt.netcoresmartech.com
   - pa.netcoresmartech.com
@@ -12078,6 +12095,9 @@
 
 [o3b4vj8j4ubecrvk91h3b.cyou] (1 removed)
   - u2zbq2.o3b4vj8j4ubecrvk91h3b.cyou
+
+[o4svlxhjun.xyz] (1 removed)
+  - www.o4svlxhjun.xyz
 
 [o6cbjty2gb4jcfpv3698.cyou] (1 removed)
   - g944xcrw.o6cbjty2gb4jcfpv3698.cyou
@@ -20119,6 +20139,9 @@
 [stat24.com] (1 removed)
   - hit.stat24.com
 
+[staticrun.app] (1 removed)
+  - shadow-1790030388103.staticrun.app
+
 [statistics.tobii.com] (1 removed)
   - api.statistics.tobii.com
 
@@ -21018,6 +21041,9 @@
 [vroltizj8zwmr4.cyou] (1 removed)
   - i.vroltizj8zwmr4.cyou
 
+[vsemp.ru] (1 removed)
+  - www.vsemp.ru
+
 [vstats.net] (1 removed)
   - www.vstats.net
 
@@ -21788,9 +21814,6 @@
 
 [zo5etlmx5mzx7wxcw.cyou] (1 removed)
   - 5rgh87i44.zo5etlmx5mzx7wxcw.cyou
-
-[zorvec.name] (1 removed)
-  - ads.zorvec.name
 
 [zovt2uiwqxm8rnj4b691.cyou] (1 removed)
   - 5bh.zovt2uiwqxm8rnj4b691.cyou
