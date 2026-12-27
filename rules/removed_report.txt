@@ -1,4 +1,4 @@
-# Removed Subdomains Report (16,704 total)
+# Removed Subdomains Report (16,700 total)
 # Format: [Parent Domain] -> Removed Subdomains
 
 [000dn.com] (1 removed)
@@ -4631,6 +4631,9 @@
 [adpush.media] (1 removed)
   - track.adpush.media
 
+[adrianvegaai.com] (1 removed)
+  - ahstp.adrianvegaai.com
+
 [adroar.com] (1 removed)
   - ads.adroar.com
 
@@ -4824,9 +4827,6 @@
 
 [adspoll.com] (1 removed)
   - www.adspoll.com
-
-[adspro.name] (1 removed)
-  - ads.adspro.name
 
 [adsready.com] (1 removed)
   - ads.adsready.com
@@ -5114,6 +5114,9 @@
 [algocashmaster.com] (1 removed)
   - www.algocashmaster.com
 
+[alivioproficial.com] (1 removed)
+  - data.alivioproficial.com
+
 [alketech.eu] (1 removed)
   - cdn-analytics.alketech.eu
 
@@ -5134,7 +5137,7 @@
 [alpenrose-mode.com] (1 removed)
   - www.alpenrose-mode.com
 
-[amazon-adsystem.com] (205 removed)
+[amazon-adsystem.com] (204 removed)
   - aax-adx.ap-southeast.3px.axp.amazon-adsystem.com
   - aax-adx.eu-west.3px.axp.amazon-adsystem.com
   - aax-adx.us-east.3px.axp.amazon-adsystem.com
@@ -5221,7 +5224,6 @@
   - assoc-msdk-eu.amazon-adsystem.com
   - assoc-msdk-us.amazon-adsystem.com
   - at-gamma-us-east.amazon-adsystem.com
-  - at-us-east.amazon-adsystem.com
   - atfe.amazon-adsystem.com
   - atue.amazon-adsystem.com
   - cdn-a.amazon-adsystem.com
@@ -5980,9 +5982,6 @@
 [bidtoolads.com] (1 removed)
   - c.bidtoolads.com
 
-[bigapis.net] (1 removed)
-  - adserver3.bigapis.net
-
 [bikeproshops.com] (1 removed)
   - www.bikeproshops.com
 
@@ -6220,9 +6219,6 @@
   - analytics.cartoonnetworkla.com
   - sanalytics.cartoonnetworkla.com
 
-[castiron.media] (1 removed)
-  - adserver.castiron.media
-
 [castoola.tv] (1 removed)
   - discoveryad.castoola.tv
 
@@ -6265,7 +6261,7 @@
 [cdert34.com] (1 removed)
   - www.cdert34.com
 
-[cdn.optimizely.com] (1087 removed)
+[cdn.optimizely.com] (1086 removed)
   - a10083930701.cdn.optimizely.com
   - a1010542634.cdn.optimizely.com
   - a10135402646.cdn.optimizely.com
@@ -6873,7 +6869,6 @@
   - a25785590076.cdn.optimizely.com
   - a25789930096.cdn.optimizely.com
   - a2584630052.cdn.optimizely.com
-  - a25852590293.cdn.optimizely.com
   - a25873760268.cdn.optimizely.com
   - a25879780104.cdn.optimizely.com
   - a25928950468.cdn.optimizely.com
@@ -7876,6 +7871,9 @@
 [data.blindster.com] (1 removed)
   - load.data.blindster.com
 
+[data.blog.01apenasteste.com] (1 removed)
+  - load.data.blog.01apenasteste.com
+
 [data.callebaut.com] (1 removed)
   - load.data.callebaut.com
 
@@ -8038,7 +8036,7 @@
 [dotbrataev.ru] (1 removed)
   - b.dotbrataev.ru
 
-[dotomi.com] (81 removed)
+[dotomi.com] (82 removed)
   - 33across-match.dotomi.com
   - addkt-match.dotomi.com
   - adobe-sync.dotomi.com
@@ -8058,6 +8056,7 @@
   - dp-sync.dotomi.com
   - emx-match.dotomi.com
   - equativ-match.dotomi.com
+  - eskimi-match.dotomi.com
   - eyeota-match.dotomi.com
   - eyeota-sync.dotomi.com
   - freewheel-match.dotomi.com
@@ -9034,8 +9033,9 @@
   - g.ezodn.com
   - go.ezodn.com
 
-[ezoic.net] (1 removed)
+[ezoic.net] (2 removed)
   - go.ezoic.net
+  - vastproxy.ezoic.net
 
 [ezptwmty654woz2n57mmuwgju.cyou] (1 removed)
   - g9m.ezptwmty654woz2n57mmuwgju.cyou
@@ -9214,9 +9214,6 @@
 [fpqzqrw4fjoor2lqiny3l.cyou] (1 removed)
   - 82rvpn.fpqzqrw4fjoor2lqiny3l.cyou
 
-[fr-casea.fr] (1 removed)
-  - www.fr-casea.fr
-
 [fr.data.adobedc.net] (2 removed)
   - eurosport.fr.data.adobedc.net
   - footlocker.fr.data.adobedc.net
@@ -9295,7 +9292,7 @@
 [fvluyczy4t2mtloqblry.cyou] (1 removed)
   - eeby8ge5n69.fvluyczy4t2mtloqblry.cyou
 
-[fwmrm.net] (138 removed)
+[fwmrm.net] (137 removed)
   - 1b656c.v.fwmrm.net
   - 1f2e7.v.fwmrm.net
   - 2356e.v.fwmrm.net
@@ -9386,7 +9383,6 @@
   - 82b2b.v.fwmrm.net
   - 82b3a.v.fwmrm.net
   - 82b63.v.fwmrm.net
-  - 82b67.v.fwmrm.net
   - 82c6e.v.fwmrm.net
   - 82e08.v.fwmrm.net
   - 82e12.v.fwmrm.net
@@ -9482,9 +9478,6 @@
 
 [garageserviceoperation.com] (1 removed)
   - api.garageserviceoperation.com
-
-[gatekeeperapp.net] (1 removed)
-  - www.gatekeeperapp.net
 
 [gatewayinterface.com] (1 removed)
   - analytic.gatewayinterface.com
@@ -10520,9 +10513,6 @@
 [insight.rakuten.kr] (1 removed)
   - member.insight.rakuten.kr
 
-[institucionalltklab.com] (1 removed)
-  - dados.institucionalltklab.com
-
 [intellectscoop.com] (6 removed)
   - cpm.intellectscoop.com
   - filter-eu.intellectscoop.com
@@ -10941,7 +10931,8 @@
   - fortnum.leadpipe.com
   - pixel.leadpipe.com
 
-[leadplace.fr] (1 removed)
+[leadplace.fr] (2 removed)
+  - sync-uid.leadplace.fr
   - tag.leadplace.fr
 
 [leanplum.com] (2 removed)
@@ -10979,10 +10970,9 @@
 [linkshare.ne.jp] (1 removed)
   - ad.linkshare.ne.jp
 
-[linksynergy.com] (12 removed)
+[linksynergy.com] (10 removed)
   - ad.linksynergy.com
   - analytics.linksynergy.com
-  - automate-frontend.linksynergy.com
   - automate.linksynergy.com
   - banner-cdn.linksynergy.com
   - banner.linksynergy.com
@@ -10991,7 +10981,6 @@
   - rad-pixel-proxy.linksynergy.com
   - rd.linksynergy.com
   - track.linksynergy.com
-  - ut.ra.linksynergy.com
 
 [linkwi.se] (1 removed)
   - gr.linkwi.se
@@ -12240,7 +12229,7 @@
   - api.omnilocal.ai
   - static.omnilocal.ai
 
-[omtrdc.net] (5912 removed)
+[omtrdc.net] (5911 removed)
   - 1005freshradio.ca.ssl.sc.omtrdc.net
   - 1011bigfm.com.ssl.sc.omtrdc.net
   - 1019rock.ca.ssl.sc.omtrdc.net
@@ -12974,7 +12963,6 @@
   - bluecrossma.com.ssl.sc.omtrdc.net
   - bluegrasscellular.com.ssl.sc.omtrdc.net
   - bluemercury.tt.omtrdc.net
-  - blueshieldca.tt.omtrdc.net
   - bmc.com.sc.omtrdc.net
   - bmc.com.ssl.sc.omtrdc.net
   - bmo.com.d1.sc.omtrdc.net
@@ -18498,6 +18486,9 @@
 [phef6trk.com] (1 removed)
   - www.phef6trk.com
 
+[phonesrefurb.com] (1 removed)
+  - data.phonesrefurb.com
+
 [pi559hyp7l1i67tll1ehmej81vrxtk.cyou] (1 removed)
   - wbq5pzt.pi559hyp7l1i67tll1ehmej81vrxtk.cyou
 
@@ -18699,8 +18690,7 @@
 [publicidees.com] (1 removed)
   - ad.publicidees.com
 
-[publisher1st.com] (2 removed)
-  - mer.publisher1st.com
+[publisher1st.com] (1 removed)
   - prebid-cache.publisher1st.com
 
 [pulsbiznesu.app] (1 removed)
@@ -19036,14 +19026,18 @@
 [romanticmaui.net] (1 removed)
   - www.romanticmaui.net
 
+[roughgroup.com] (1 removed)
+  - pixel.roughgroup.com
+
 [roverinvolv.bid] (1 removed)
   - prk.roverinvolv.bid
 
 [rr1cbbr7yychgx.cyou] (1 removed)
   - qz4tvlbx1qbtlv.rr1cbbr7yychgx.cyou
 
-[rs6.net] (1 removed)
+[rs6.net] (2 removed)
   - 9ez6jphbb.cc.rs6.net
+  - a.rs6.net
 
 [rsbrjk4ik.com] (1 removed)
   - www.rsbrjk4ik.com
@@ -19126,10 +19120,13 @@
   - video-ads.rubiconproject.com
   - video-outstream.rubiconproject.com
 
-[rubiconproject.com.edgekey.net] (3 removed)
+[rubiconproject.com.edgekey.net] (6 removed)
+  - ads-dev0.rubiconproject.com.edgekey.net
   - eus.rubiconproject.com.edgekey.net
   - link.rubiconproject.com.edgekey.net
   - multiformat.rubiconproject.com.edgekey.net
+  - video-ads-apex.rubiconproject.com.edgekey.net
+  - video-outstream.rubiconproject.com.edgekey.net
 
 [rudderlabs.com] (1 removed)
   - cdn.rudderlabs.com
@@ -19218,6 +19215,9 @@
 
 [scmpacdn.com] (1 removed)
   - os.scmpacdn.com
+
+[scour.com] (1 removed)
+  - click.scour.com
 
 [sdx.ru] (1 removed)
   - s.sdx.ru
@@ -20061,9 +20061,6 @@
 [sst.memoris.dk] (1 removed)
   - www.sst.memoris.dk
 
-[sst.naturalpaint.ro] (1 removed)
-  - load.sst.naturalpaint.ro
-
 [sst.nettilamppu.fi] (1 removed)
   - collector.sst.nettilamppu.fi
 
@@ -20138,9 +20135,6 @@
 
 [stat24.com] (1 removed)
   - hit.stat24.com
-
-[staticrun.app] (1 removed)
-  - shadow-1790030388103.staticrun.app
 
 [statistics.tobii.com] (1 removed)
   - api.statistics.tobii.com
@@ -20223,9 +20217,6 @@
 
 [swype3-rtbix.top] (1 removed)
   - pixel-eu.swype3-rtbix.top
-
-[sxk9m8x.cn] (1 removed)
-  - www.sxk9m8x.cn
 
 [symplr.de] (1 removed)
   - cockpit.symplr.de
@@ -21681,9 +21672,6 @@
 
 [yh37cujxy185klop75izykm62.cyou] (1 removed)
   - k3l4ttm1.yh37cujxy185klop75izykm62.cyou
-
-[yhcu.cn] (1 removed)
-  - www.yhcu.cn
 
 [yidu.cc] (1 removed)
   - bd1.yidu.cc
