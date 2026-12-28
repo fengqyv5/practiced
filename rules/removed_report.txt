@@ -1,4 +1,4 @@
-# Removed Subdomains Report (16,700 total)
+# Removed Subdomains Report (16,697 total)
 # Format: [Parent Domain] -> Removed Subdomains
 
 [000dn.com] (1 removed)
@@ -5137,7 +5137,7 @@
 [alpenrose-mode.com] (1 removed)
   - www.alpenrose-mode.com
 
-[amazon-adsystem.com] (204 removed)
+[amazon-adsystem.com] (203 removed)
   - aax-adx.ap-southeast.3px.axp.amazon-adsystem.com
   - aax-adx.eu-west.3px.axp.amazon-adsystem.com
   - aax-adx.us-east.3px.axp.amazon-adsystem.com
@@ -5223,7 +5223,6 @@
   - assoc-msdk-cn.amazon-adsystem.com
   - assoc-msdk-eu.amazon-adsystem.com
   - assoc-msdk-us.amazon-adsystem.com
-  - at-gamma-us-east.amazon-adsystem.com
   - atfe.amazon-adsystem.com
   - atue.amazon-adsystem.com
   - cdn-a.amazon-adsystem.com
@@ -7401,6 +7400,9 @@
 [chodri.com] (1 removed)
   - server.chodri.com
 
+[chourok.net] (1 removed)
+  - www.chourok.net
+
 [chronischepancreatitis.nl] (1 removed)
   - www.chronischepancreatitis.nl
 
@@ -7469,9 +7471,10 @@
   - stories.cleverpush.com
   - wp-stage.cleverpush.com
 
-[clevertap.com] (2 removed)
+[clevertap.com] (3 removed)
   - api.clevertap.com
   - static.clevertap.com
+  - web-native-display-campaign.clevertap.com
 
 [cli.bz] (1 removed)
   - native.cli.bz
@@ -7735,10 +7738,6 @@
 
 [creditpromo.com] (1 removed)
   - www.creditpromo.com
-
-[crownpeak.com] (2 removed)
-  - snippet.omm.crownpeak.com
-  - wco.crownpeak.com
 
 [crypto2.bnd-group.com] (1 removed)
   - www.crypto2.bnd-group.com
@@ -9005,11 +9004,12 @@
   - click-v4.expmidclk.com
   - click.expmidclk.com
 
-[exponea.com] (5 removed)
+[exponea.com] (6 removed)
   - api-bho.exponea.com
   - api.eu1.exponea.com
   - api.exponea.com
   - fcg-api.exponea.com
+  - indrive-api.exponea.com
   - sgtm.exponea.com
 
 [expoteam.net] (1 removed)
@@ -9660,6 +9660,9 @@
 [gfwpu4re8uxurkkh95.cyou] (1 removed)
   - feyrk8tiop1gerznom92t.gfwpu4re8uxurkkh95.cyou
 
+[gg3a.cc] (1 removed)
+  - www.gg3a.cc
+
 [ggzpxymhpceopgtoc.cyou] (1 removed)
   - 41p.ggzpxymhpceopgtoc.cyou
 
@@ -10185,9 +10188,6 @@
 [hansvanderwerf.nl] (1 removed)
   - www.hansvanderwerf.nl
 
-[hao.360.cn] (1 removed)
-  - click.stat.hao.360.cn
-
 [happyyong.com] (1 removed)
   - www.happyyong.com
 
@@ -10197,6 +10197,9 @@
 
 [hashing.win] (1 removed)
   - www.hashing.win
+
+[hashvault.pro] (1 removed)
+  - pool.hashvault.pro
 
 [hautboyhellen.com] (1 removed)
   - iv.hautboyhellen.com
@@ -10258,9 +10261,6 @@
 
 [holzgluck.de] (1 removed)
   - www.holzgluck.de
-
-[honeybadger.io] (1 removed)
-  - echidna.honeybadger.io
 
 [hookrelay.dev] (1 removed)
   - horse.hookrelay.dev
@@ -10999,9 +10999,6 @@
 [live-website.com] (2 removed)
   - myblog-z4u5lhdbk9.live-website.com
   - myhostingforword-aw59mg2gh6.live-website.com
-
-[livebet-app.fr] (1 removed)
-  - www.livebet-app.fr
 
 [livejasmin.com] (16 removed)
   - 2.livejasmin.com
@@ -12229,7 +12226,7 @@
   - api.omnilocal.ai
   - static.omnilocal.ai
 
-[omtrdc.net] (5911 removed)
+[omtrdc.net] (5912 removed)
   - 1005freshradio.ca.ssl.sc.omtrdc.net
   - 1011bigfm.com.ssl.sc.omtrdc.net
   - 1019rock.ca.ssl.sc.omtrdc.net
@@ -14880,6 +14877,7 @@
   - illycaffe.sc.omtrdc.net
   - illycaffe.tt.omtrdc.net
   - ilotteryillinois.d2.sc.omtrdc.net
+  - ilotteryillinois.sc.omtrdc.net
   - ilotteryillinois.tt.omtrdc.net
   - ilunion.tt.omtrdc.net
   - ilyouthcare.com.sc.omtrdc.net
@@ -18172,12 +18170,13 @@
 [oortstorages.com] (1 removed)
   - adolfoqsalondmacha.standard.us-east-1.oortstorages.com
 
-[op-mobile.opera.com] (11 removed)
+[op-mobile.opera.com] (12 removed)
   - ads-config.op-mobile.opera.com
   - ams-ads.op-mobile.opera.com
   - api-a.op-mobile.opera.com
   - dl-adx.op-mobile.opera.com
   - dot-a.op-mobile.opera.com
+  - img-odx.op-mobile.opera.com
   - news-af.op-mobile.opera.com
   - pps-log.op-mobile.opera.com
   - px-adx.geo2.op-mobile.opera.com
@@ -18509,6 +18508,9 @@
 
 [piwik.zici.fr] (1 removed)
   - www.piwik.zici.fr
+
+[pixels.ai] (1 removed)
+  - analytics.pixels.ai
 
 [piximedia.fr] (1 removed)
   - broadcast.piximedia.fr
@@ -19348,12 +19350,6 @@
 
 [sgdmobile.com] (1 removed)
   - track.sgdmobile.com
-
-[sgsnssdk.com] (4 removed)
-  - i-n.sgsnssdk.com
-  - log-tb.sgsnssdk.com
-  - log.sgsnssdk.com
-  - pangolin16.sgsnssdk.com
 
 [sgtm.20bet.com] (1 removed)
   - load.sgtm.20bet.com
@@ -20617,9 +20613,6 @@
 
 [tw.cx] (1 removed)
   - e.tw.cx
-
-[twelvewhales.com] (1 removed)
-  - webtrader.twelvewhales.com
 
 [twibida.com] (4 removed)
   - api.twibida.com
