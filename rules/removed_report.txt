@@ -1,4 +1,4 @@
-# Removed Subdomains Report (16,725 total)
+# Removed Subdomains Report (16,723 total)
 # Format: [Parent Domain] -> Removed Subdomains
 
 [000dn.com] (1 removed)
@@ -130,6 +130,9 @@
 
 [22cr89c3zcfmn7.cyou] (1 removed)
   - l.22cr89c3zcfmn7.cyou
+
+[234doo.com] (1 removed)
+  - cdn.234doo.com
 
 [24-fahrradladen.com] (1 removed)
   - www.24-fahrradladen.com
@@ -446,7 +449,6 @@
   - bnk30livejs.112.2o7.net
   - bnkholic.112.2o7.net
   - bnkr8dev.112.2o7.net
-  - bnppcardifareapersonaleit.112.2o7.net
   - bnppcardifbrazilacioneseuseguro.112.2o7.net
   - bnppcardifperu.112.2o7.net
   - bntbcstglobal.112.2o7.net
@@ -474,6 +476,7 @@
   - brocade.com.102.122.2o7.net
   - bruceclay.112.2o7.net
   - brvknwldgcntrb2bbrvknowledgecenter.112.2o7.net
+  - budget.112.2o7.net
   - buell.com.102.122.2o7.net
   - builderonlinecom.112.2o7.net
   - bulldog.122.2o7.net
@@ -1137,6 +1140,7 @@
   - hr.112.2o7.net
   - hswmedia.122.2o7.net
   - hu.112.2o7.net
+  - hu.122.2o7.net
   - hulu.112.2o7.net
   - huludev.112.2o7.net
   - hydraulicspneumatics.com.102.122.2o7.net
@@ -1793,7 +1797,6 @@
   - projectshow.com.102.122.2o7.net
   - proplan.com.102.122.2o7.net
   - protectmyid.com.102.122.2o7.net
-  - provident.hu.122.2o7.net
   - prudentialusprod.112.2o7.net
   - pt.102.122.2o7.net
   - pt.112.2o7.net
@@ -4496,6 +4499,9 @@
   - xml-eu-v4.aderbid.co
   - xml-v4.aderbid.co
 
+[aderserve.com] (1 removed)
+  - analytics.aderserve.com
+
 [adflores.com] (4 removed)
   - filter.adflores.com
   - login.adflores.com
@@ -5672,6 +5678,9 @@
 [analytics2.1ge.net] (1 removed)
   - demo.analytics2.1ge.net
 
+[anatomytruthfullylicence.com] (1 removed)
+  - www.anatomytruthfullylicence.com
+
 [and.co.uk] (3 removed)
   - crta.and.co.uk
   - swa.and.co.uk
@@ -5750,6 +5759,9 @@
 
 [appfolio-analytics.com] (1 removed)
   - tenant-content.apm.appfolio-analytics.com
+
+[appgrowth.com] (1 removed)
+  - creative-cdn.appgrowth.com
 
 [appkee.cz] (1 removed)
   - partneri.appkee.cz
@@ -5886,9 +5898,6 @@
 
 [auth.tryalfamen.com] (1 removed)
   - load.auth.tryalfamen.com
-
-[auto-crypto.click] (1 removed)
-  - matomo.auto-crypto.click
 
 [avct.cloud] (1 removed)
   - measure.lamp.avct.cloud
@@ -6314,6 +6323,9 @@
 [cappu-vt-prod-vairports-matomo01.dcsrv.eu] (1 removed)
   - matomo.cappu-vt-prod-vairports-matomo01.dcsrv.eu
 
+[caramel.am] (1 removed)
+  - ads.caramel.am
+
 [carasexe.com] (1 removed)
   - promo.carasexe.com
 
@@ -6360,7 +6372,7 @@
   - managewqebpoajasd0ugoj3w.webappaseojsd0uhgoh3jwlsdfhg.ccwu.cc
   - webappanf9asygsiodg342sdhg.ccwu.cc
 
-[cdn.optimizely.com] (1060 removed)
+[cdn.optimizely.com] (1059 removed)
   - a10083930701.cdn.optimizely.com
   - a1010542634.cdn.optimizely.com
   - a10135402646.cdn.optimizely.com
@@ -7091,7 +7103,6 @@
   - a28546730169.cdn.optimizely.com
   - a28554780121.cdn.optimizely.com
   - a28562140225.cdn.optimizely.com
-  - a28563520152.cdn.optimizely.com
   - a28571740018.cdn.optimizely.com
   - a28574330137.cdn.optimizely.com
   - a28574400018.cdn.optimizely.com
@@ -7822,10 +7833,6 @@
 [creditpromo.com] (1 removed)
   - www.creditpromo.com
 
-[crownpeak.com] (2 removed)
-  - snippet.omm.crownpeak.com
-  - wco.crownpeak.com
-
 [crypto2.bnd-group.com] (1 removed)
   - www.crypto2.bnd-group.com
 
@@ -7906,9 +7913,6 @@
 
 [d.xiaomi.com] (1 removed)
   - api.d.xiaomi.com
-
-[d033093f1f.com] (1 removed)
-  - 10f08b9ab4.d033093f1f.com
 
 [d083736b64.com] (1 removed)
   - f2efe1d348.d083736b64.com
@@ -8161,14 +8165,16 @@
 [dotbrataev.ru] (1 removed)
   - b.dotbrataev.ru
 
-[dotomi.com] (79 removed)
+[dotomi.com] (82 removed)
   - 33across-match.dotomi.com
+  - addkt-match.dotomi.com
   - adobe-sync.dotomi.com
   - ads.dotomi.com
   - adswizz-match.dotomi.com
   - afp.dotomi.com
   - amazon-tam-match.dotomi.com
   - ams-login.dotomi.com
+  - ams-usadmm-ds.dotomi.com
   - ams-usadmm.dotomi.com
   - aol-match.dotomi.com
   - apnx-match.dotomi.com
@@ -8209,6 +8215,7 @@
   - medianet-match.dotomi.com
   - mediaplex-match.dotomi.com
   - msg.dotomi.com
+  - nessy-stage.dotomi.com
   - ogury-match.dotomi.com
   - openweb-match.dotomi.com
   - openx2-match.dotomi.com
@@ -8719,6 +8726,9 @@
 [ebonyhour.com] (1 removed)
   - mil.ebonyhour.com
 
+[ecosoc-gov.com] (1 removed)
+  - www.ecosoc-gov.com
+
 [eczyl.com] (1 removed)
   - trck.eczyl.com
 
@@ -9202,6 +9212,9 @@
 [fa79b54337.com] (1 removed)
   - 02b38ee0a0.fa79b54337.com
 
+[fairybroadacceptance.com] (1 removed)
+  - www.fairybroadacceptance.com
+
 [fascparbate.com] (1 removed)
   - nv.fascparbate.com
 
@@ -9634,7 +9647,7 @@
 [gekjuixgvzywv8nl.cyou] (1 removed)
   - 79w2.gekjuixgvzywv8nl.cyou
 
-[gemius.pl] (123 removed)
+[gemius.pl] (124 removed)
   - 15minadlt.hit.gemius.pl
   - 209176.hit.gemius.pl
   - adbg.hit.gemius.pl
@@ -9674,6 +9687,7 @@
   - gadk.hit.gemius.pl
   - gaee.hit.gemius.pl
   - gail.hit.gemius.pl
+  - gakw.hit.gemius.pl
   - galt.hit.gemius.pl
   - galu.hit.gemius.pl
   - galv.hit.gemius.pl
@@ -10338,9 +10352,6 @@
 [hansvanderwerf.nl] (1 removed)
   - www.hansvanderwerf.nl
 
-[hao.360.cn] (1 removed)
-  - click.stat.hao.360.cn
-
 [happyyong.com] (1 removed)
   - www.happyyong.com
 
@@ -10350,6 +10361,9 @@
 
 [hashing.win] (1 removed)
   - www.hashing.win
+
+[hashvault.pro] (1 removed)
+  - pool.hashvault.pro
 
 [hautboyhellen.com] (1 removed)
   - iv.hautboyhellen.com
@@ -10414,9 +10428,6 @@
 
 [holzgluck.de] (1 removed)
   - www.holzgluck.de
-
-[honeybadger.io] (1 removed)
-  - echidna.honeybadger.io
 
 [hookrelay.dev] (1 removed)
   - horse.hookrelay.dev
@@ -11145,12 +11156,15 @@
 [linkshare.ne.jp] (1 removed)
   - ad.linkshare.ne.jp
 
-[linksynergy.com] (7 removed)
+[linksynergy.com] (10 removed)
   - ad.linksynergy.com
   - analytics.linksynergy.com
   - automate.linksynergy.com
+  - banner-cdn.linksynergy.com
   - banner.linksynergy.com
   - cli.linksynergy.com
+  - merchant.linksynergy.com
+  - rad-pixel-proxy.linksynergy.com
   - rd.linksynergy.com
   - track.linksynergy.com
 
@@ -11172,12 +11186,15 @@
   - myblog-z4u5lhdbk9.live-website.com
   - myhostingforword-aw59mg2gh6.live-website.com
 
-[livejasmin.com] (16 removed)
+[livejasmin.com] (20 removed)
   - 2.livejasmin.com
   - ccs.livejasmin.com
+  - cradver.livejasmin.com
+  - crcom.livejasmin.com
   - creatives.livejasmin.com
   - crmacd.livejasmin.com
   - crmapt.livejasmin.com
+  - crmkt.livejasmin.com
   - crmpt.livejasmin.com
   - crmrc.livejasmin.com
   - crmt.livejasmin.com
@@ -11186,6 +11203,7 @@
   - crpop.livejasmin.com
   - crprt.livejasmin.com
   - crt.livejasmin.com
+  - crtinf.livejasmin.com
   - m.livejasmin.com
   - modelcenter.livejasmin.com
   - secure.livejasmin.com
@@ -11234,9 +11252,6 @@
 
 [loader.auraherbals.pl] (1 removed)
   - load.loader.auraherbals.pl
-
-[loansfield.com] (1 removed)
-  - www.loansfield.com
 
 [loantrck.com] (1 removed)
   - t.loantrck.com
@@ -11635,9 +11650,6 @@
 
 [measurement.popsockets.com] (1 removed)
   - www.measurement.popsockets.com
-
-[meazy-ads.com] (1 removed)
-  - sync.meazy-ads.com
 
 [mediaget.com] (1 removed)
   - sentry.mediaget.com
@@ -12447,7 +12459,7 @@
   - api.omnilocal.ai
   - static.omnilocal.ai
 
-[omtrdc.net] (5826 removed)
+[omtrdc.net] (5814 removed)
   - 1005freshradio.ca.ssl.sc.omtrdc.net
   - 1011bigfm.com.ssl.sc.omtrdc.net
   - 1019rock.ca.ssl.sc.omtrdc.net
@@ -12541,6 +12553,7 @@
   - abilifymaintena.com.ssl.d2.sc.omtrdc.net
   - abnamro.sc.omtrdc.net
   - abnamro.tt.omtrdc.net
+  - aboutamzn.tt.omtrdc.net
   - absa.tt.omtrdc.net
   - absabank.d2.sc.omtrdc.net
   - absabank.sc.omtrdc.net
@@ -12596,7 +12609,6 @@
   - adobevlab.com.ssl.sc.omtrdc.net
   - adt.com.ssl.sc.omtrdc.net
   - adultswim.co.uk.ssl.sc.omtrdc.net
-  - advancedinfoservicespubliccompanylimited.sc.omtrdc.net
   - ae.sc.omtrdc.net
   - ae.ssl.sc.omtrdc.net
   - aelca.es.ssl.sc.omtrdc.net
@@ -12742,7 +12754,6 @@
   - americaninno.com.ssl.sc.omtrdc.net
   - americanmachinist.com.ssl.sc.omtrdc.net
   - americanwesthomes.com.ssl.sc.omtrdc.net
-  - amerigaspropanelp.tt.omtrdc.net
   - ameriprisestats.com.ssl.sc.omtrdc.net
   - amfam.com.d1.sc.omtrdc.net
   - amfam.com.ssl.d1.sc.omtrdc.net
@@ -12753,7 +12764,6 @@
   - amitiza.com.ssl.sc.omtrdc.net
   - ampconfig.sc.omtrdc.net
   - amplifon.com.sc.omtrdc.net
-  - amplifon.d3.sc.omtrdc.net
   - amplifongroup.tt.omtrdc.net
   - ampservicesnz.tt.omtrdc.net
   - amtrakdigital.tt.omtrdc.net
@@ -13055,8 +13065,6 @@
   - bcg.com.ssl.sc.omtrdc.net
   - bcp.tt.omtrdc.net
   - bcv.sc.omtrdc.net
-  - bcw.tt.omtrdc.net
-  - bcwfomde.sc.omtrdc.net
   - bddf.d3.sc.omtrdc.net
   - bddf.sc.omtrdc.net
   - be.d1.sc.omtrdc.net
@@ -13437,7 +13445,6 @@
   - casio-intl.com.ssl.sc.omtrdc.net
   - casio-watches.com.ssl.sc.omtrdc.net
   - casio.com.ssl.sc.omtrdc.net
-  - casio.sc.omtrdc.net
   - casiocomputer.tt.omtrdc.net
   - cat.sc.omtrdc.net
   - cat.ssl.sc.omtrdc.net
@@ -13482,6 +13489,7 @@
   - celticarehealthplan.com.ssl.sc.omtrdc.net
   - cendantchg.sc.omtrdc.net
   - cenpaticointegratedcareaz.com.ssl.sc.omtrdc.net
+  - centene.sc.omtrdc.net
   - centex.com.ssl.sc.omtrdc.net
   - centricaplc.tt.omtrdc.net
   - centurion.sc.omtrdc.net
@@ -13865,7 +13873,6 @@
   - cwbank.com.sc.omtrdc.net
   - cwbank.com.ssl.sc.omtrdc.net
   - cy.ssl.sc.omtrdc.net
-  - cyberark.sc.omtrdc.net
   - cytivalifesciences.com.sc.omtrdc.net
   - cytivalifesciences.com.ssl.sc.omtrdc.net
   - cz.d1.sc.omtrdc.net
@@ -14582,7 +14589,6 @@
   - fr.ssl.d2.sc.omtrdc.net
   - fr.ssl.d3.sc.omtrdc.net
   - fraport.com.sc.omtrdc.net
-  - frasersproperty.tt.omtrdc.net
   - free-prepaid.de.ssl.sc.omtrdc.net
   - freecreditreport.com.sc.omtrdc.net
   - freecreditreport.com.ssl.sc.omtrdc.net
@@ -14604,7 +14610,6 @@
   - frontline.com.ssl.sc.omtrdc.net
   - frozenthemusical.co.uk.ssl.sc.omtrdc.net
   - fsgamer.com.ssl.sc.omtrdc.net
-  - fsnecommerce.sc.omtrdc.net
   - fsunews.com.sc.omtrdc.net
   - fsunews.com.ssl.sc.omtrdc.net
   - fti.d3.sc.omtrdc.net
@@ -15198,7 +15203,6 @@
   - iwakifc.com.ssl.sc.omtrdc.net
   - iwceexpo.com.ssl.sc.omtrdc.net
   - izgxeiabxv.omtrdc.net
-  - izotope.tt.omtrdc.net
   - jack1023.com.ssl.sc.omtrdc.net
   - jack1031.ca.ssl.sc.omtrdc.net
   - jack929.com.ssl.sc.omtrdc.net
@@ -16699,7 +16703,6 @@
   - redding.com.ssl.sc.omtrdc.net
   - redhat.com.sc.omtrdc.net
   - redletterdays.co.uk.ssl.sc.omtrdc.net
-  - redtag.tt.omtrdc.net
   - reebok.com.ssl.sc.omtrdc.net
   - reedbusinessinternat.tt.omtrdc.net
   - reedexhibitions.tt.omtrdc.net
@@ -17086,6 +17089,7 @@
   - siemens.com.ssl.sc.omtrdc.net
   - siemens.d1.sc.omtrdc.net
   - siemens.sc.omtrdc.net
+  - signaliduna.tt.omtrdc.net
   - signify.com.sc.omtrdc.net
   - siliconlabs.tt.omtrdc.net
   - silverdollarcity.com.sc.omtrdc.net
@@ -17365,7 +17369,6 @@
   - sunrise.tt.omtrdc.net
   - sunshinehealth.com.sc.omtrdc.net
   - sunshinehealth.com.ssl.sc.omtrdc.net
-  - sunstarsuissesa.sc.omtrdc.net
   - sunstarsuissesa.tt.omtrdc.net
   - suntrust.com.sc.omtrdc.net
   - supercuts.com.sc.omtrdc.net
@@ -17507,7 +17510,6 @@
   - tennessean.com.ssl.d1.sc.omtrdc.net
   - tesco.com.ssl.sc.omtrdc.net
   - tescomobile.com.sc.omtrdc.net
-  - tescomobile.tt.omtrdc.net
   - tescostores.sc.omtrdc.net
   - testciscosystemsinc.tt.omtrdc.net
   - testck.com.ssl.sc.omtrdc.net
@@ -17876,7 +17878,6 @@
   - vaccineshoppe.com.ssl.d1.sc.omtrdc.net
   - vaccineshoppecanada.com.ssl.d1.sc.omtrdc.net
   - vailresorts.tt.omtrdc.net
-  - valentino.sc.omtrdc.net
   - valumart.ca.ssl.sc.omtrdc.net
   - vamosacorrer.com.sc.omtrdc.net
   - vamosacorrer.com.ssl.sc.omtrdc.net
@@ -18054,7 +18055,6 @@
   - waukeshanow.com.ssl.sc.omtrdc.net
   - wausaudailyherald.com.ssl.d1.sc.omtrdc.net
   - wauwatosanow.com.ssl.sc.omtrdc.net
-  - wbg.tt.omtrdc.net
   - wbmason.sc.omtrdc.net
   - wcsh6.com.sc.omtrdc.net
   - wcsh6.com.ssl.sc.omtrdc.net
@@ -18651,6 +18651,12 @@
 [piwik.zici.fr] (1 removed)
   - www.piwik.zici.fr
 
+[pixels.ai] (1 removed)
+  - analytics.pixels.ai
+
+[piximedia.fr] (1 removed)
+  - broadcast.piximedia.fr
+
 [placed.com] (1 removed)
   - api.placed.com
 
@@ -18677,6 +18683,9 @@
 
 [pm4f6lilob5wu172thyt6jb.cyou] (1 removed)
   - zguj867pwxfn1.pm4f6lilob5wu172thyt6jb.cyou
+
+[pmsrv.co] (1 removed)
+  - analytics.pmsrv.co
 
 [pmwzuf567glojz.cyou] (1 removed)
   - xjx65c.pmwzuf567glojz.cyou
@@ -18770,6 +18779,9 @@
 
 [premiumimpression.com] (1 removed)
   - tg1.premiumimpression.com
+
+[presscommtech.com] (1 removed)
+  - adv.presscommtech.com
 
 [prf.hn] (7 removed)
   - adobe-creative.prf.hn
@@ -19176,9 +19188,8 @@
 [rr1cbbr7yychgx.cyou] (1 removed)
   - qz4tvlbx1qbtlv.rr1cbbr7yychgx.cyou
 
-[rs6.net] (2 removed)
+[rs6.net] (1 removed)
   - 9ez6jphbb.cc.rs6.net
-  - a.rs6.net
 
 [rsbrjk4ik.com] (1 removed)
   - www.rsbrjk4ik.com
@@ -19490,12 +19501,6 @@
 
 [sgdmobile.com] (1 removed)
   - track.sgdmobile.com
-
-[sgsnssdk.com] (4 removed)
-  - i-n.sgsnssdk.com
-  - log-tb.sgsnssdk.com
-  - log.sgsnssdk.com
-  - pangolin16.sgsnssdk.com
 
 [sgtm.20bet.com] (1 removed)
   - load.sgtm.20bet.com
@@ -21047,7 +21052,7 @@
 [ur5tyhny69q53nntcz.cyou] (1 removed)
   - 8nqp2.ur5tyhny69q53nntcz.cyou
 
-[urbanairship.com] (53 removed)
+[urbanairship.com] (52 removed)
   - boxoffice.urbanairship.com
   - c00001-dl.urbanairship.com
   - c00028-dl.urbanairship.com
@@ -21084,7 +21089,6 @@
   - c00305-dl.urbanairship.com
   - c00307-dl.urbanairship.com
   - c00316-dl.urbanairship.com
-  - c00347-dl.urbanairship.com
   - c00351-dl.urbanairship.com
   - c00354-dl.urbanairship.com
   - c00355-dl.urbanairship.com
@@ -21424,6 +21428,9 @@
 [web1337.net] (1 removed)
   - appleid.web1337.net
 
+[web2media.sk] (1 removed)
+  - turbo.web2media.sk
+
 [web3000.co.uk] (1 removed)
   - www.web3000.co.uk
 
@@ -21560,7 +21567,7 @@
 [wrmuzkc7bbz4qo769u4tx7wehbf.cyou] (1 removed)
   - 225c.wrmuzkc7bbz4qo769u4tx7wehbf.cyou
 
-[wt-eu02.net] (242 removed)
+[wt-eu02.net] (243 removed)
   - 117490221505998.wt-eu02.net
   - 125611812418194.wt-eu02.net
   - 131461696734151.wt-eu02.net
@@ -21785,6 +21792,7 @@
   - prosiebensat1puls4.wt-eu02.net
   - rai-italia01.wt-eu02.net
   - rdsitalia01.wt-eu02.net
+  - responder.wt-eu02.net
   - rockolitalia01.wt-eu02.net
   - saarbruecker-zeitung.wt-eu02.net
   - sdkurier-de01.wt-eu02.net
