@@ -1,4 +1,4 @@
-# Removed Subdomains Report (16,723 total)
+# Removed Subdomains Report (16,551 total)
 # Format: [Parent Domain] -> Removed Subdomains
 
 [000dn.com] (1 removed)
@@ -164,7 +164,7 @@
 [2lyikhpb5bigj64nj7.cyou] (1 removed)
   - 5l4f8bq.2lyikhpb5bigj64nj7.cyou
 
-[2o7.net] (2178 removed)
+[2o7.net] (2177 removed)
   - 032lexusdealers.112.2o7.net
   - 1-2-fly.com.102.122.2o7.net
   - 102.112.2o7.net
@@ -476,7 +476,6 @@
   - brocade.com.102.122.2o7.net
   - bruceclay.112.2o7.net
   - brvknwldgcntrb2bbrvknowledgecenter.112.2o7.net
-  - budget.112.2o7.net
   - buell.com.102.122.2o7.net
   - builderonlinecom.112.2o7.net
   - bulldog.122.2o7.net
@@ -2710,6 +2709,9 @@
 
 [7937mkij8nh2yl.cyou] (1 removed)
   - 1pb6rq.7937mkij8nh2yl.cyou
+
+[7ce48c6052.com] (1 removed)
+  - www.7ce48c6052.com
 
 [7eee1xb9z82txgfkvxqv.cyou] (1 removed)
   - rhb1624blork.7eee1xb9z82txgfkvxqv.cyou
@@ -6263,6 +6265,9 @@
   - telemetry-events.bydata.com
   - telemetry.bydata.com
 
+[c18f3ffc23.com] (1 removed)
+  - www.c18f3ffc23.com
+
 [c1qoyyyjlnkx4h.cyou] (1 removed)
   - uc5gbql.c1qoyyyjlnkx4h.cyou
 
@@ -6372,7 +6377,7 @@
   - managewqebpoajasd0ugoj3w.webappaseojsd0uhgoh3jwlsdfhg.ccwu.cc
   - webappanf9asygsiodg342sdhg.ccwu.cc
 
-[cdn.optimizely.com] (1059 removed)
+[cdn.optimizely.com] (1054 removed)
   - a10083930701.cdn.optimizely.com
   - a1010542634.cdn.optimizely.com
   - a10135402646.cdn.optimizely.com
@@ -6496,7 +6501,6 @@
   - a166211981.cdn.optimizely.com
   - a166688199.cdn.optimizely.com
   - a16721560778.cdn.optimizely.com
-  - a16770160525.cdn.optimizely.com
   - a16844480238.cdn.optimizely.com
   - a16854766608.cdn.optimizely.com
   - a16858623153.cdn.optimizely.com
@@ -6737,7 +6741,6 @@
   - a22397541806.cdn.optimizely.com
   - a22452380217.cdn.optimizely.com
   - a22462820096.cdn.optimizely.com
-  - a22527921165.cdn.optimizely.com
   - a22600510959.cdn.optimizely.com
   - a22612690898.cdn.optimizely.com
   - a22633641389.cdn.optimizely.com
@@ -6947,7 +6950,6 @@
   - a25658390367.cdn.optimizely.com
   - a25658580324.cdn.optimizely.com
   - a25668020029.cdn.optimizely.com
-  - a25668240044.cdn.optimizely.com
   - a25670000279.cdn.optimizely.com
   - a25672140279.cdn.optimizely.com
   - a25672680034.cdn.optimizely.com
@@ -7168,7 +7170,6 @@
   - a30347390156.cdn.optimizely.com
   - a30388500107.cdn.optimizely.com
   - a30397970302.cdn.optimizely.com
-  - a30402040484.cdn.optimizely.com
   - a30406320356.cdn.optimizely.com
   - a304207300.cdn.optimizely.com
   - a30423700262.cdn.optimizely.com
@@ -7244,7 +7245,6 @@
   - a5076115664928768.cdn.optimizely.com
   - a5086714796965888.cdn.optimizely.com
   - a5090114122.cdn.optimizely.com
-  - a5099635881017344.cdn.optimizely.com
   - a5110280405909504.cdn.optimizely.com
   - a5113954737848320.cdn.optimizely.com
   - a5132049628004352.cdn.optimizely.com
@@ -7839,6 +7839,9 @@
 [csjplatform.com] (1 removed)
   - reward-api.csjplatform.com
 
+[csyndication.com] (1 removed)
+  - cdn.csyndication.com
+
 [ctrltech.ai] (1 removed)
   - x.ctrltech.ai
 
@@ -7940,9 +7943,6 @@
 
 [d9567f4666.com] (1 removed)
   - af45486d80.d9567f4666.com
-
-[da1b05834d.com] (1 removed)
-  - 3cabf4dbb4.da1b05834d.com
 
 [daraz.com] (1 removed)
   - net.daraz.com
@@ -8123,6 +8123,9 @@
 
 [display.io] (1 removed)
   - appsrv.display.io
+
+[djfiln.com] (1 removed)
+  - look.djfiln.com
 
 [djtig.com] (1 removed)
   - cdn.djtig.com
@@ -8726,9 +8729,6 @@
 [ebonyhour.com] (1 removed)
   - mil.ebonyhour.com
 
-[ecosoc-gov.com] (1 removed)
-  - www.ecosoc-gov.com
-
 [eczyl.com] (1 removed)
   - trck.eczyl.com
 
@@ -8874,173 +8874,6 @@
 
 [etzej1fu6q755opovuwz.cyou] (1 removed)
   - 9ohyhwyt4qrh.etzej1fu6q755opovuwz.cyou
-
-[eu.cc] (165 removed)
-  - 6o8v17.centrum-ochrony.eu.cc
-  - action-paycore-pl1.eu.cc
-  - aesypark.eu.cc
-  - apoewplq.eu.cc
-  - aska24ppl.eu.cc
-  - aster023.eu.cc
-  - autostrada2.eu.cc
-  - axvftrz.eu.cc
-  - babratu9gvft.eu.cc
-  - bbuu12jbgtiq.eu.cc
-  - bcaui20jwbr.eu.cc
-  - byui11jwkqp.eu.cc
-  - customverify.eu.cc
-  - cyrus-nyc.eu.cc
-  - ddelivered24.eu.cc
-  - dnejwki2jwnw.eu.cc
-  - docazkapos24.eu.cc
-  - doda24pl.eu.cc
-  - dokadka24pl.eu.cc
-  - domdom24pl.eu.cc
-  - dosta24ppl.eu.cc
-  - dostawa244pl.eu.cc
-  - dostawaa24pl.eu.cc
-  - dostawwa24pl.eu.cc
-  - dostika24pl.eu.cc
-  - dpd.nowe-25-10.eu.cc
-  - dpd.paypay-pl2.eu.cc
-  - e-urzad.eu.cc
-  - ehdniu4jwnw.eu.cc
-  - eurobankel.eu.cc
-  - fefdn27beios.eu.cc
-  - fixpol24plq.eu.cc
-  - fyujb23iqp.eu.cc
-  - gbhy3fcgyu.eu.cc
-  - gippo24ppl.eu.cc
-  - golpados24pll.eu.cc
-  - gov-kiv.eu.cc
-  - gov-pl.eu.cc
-  - govpl.eu.cc
-  - gvu13jnwo.eu.cc
-  - gyhrue47uy.eu.cc
-  - gyuhd22ndi.eu.cc
-  - handyhand.eu.cc
-  - hawsko.eu.cc
-  - hev23hwop.eu.cc
-  - hgyuj8gdeer.eu.cc
-  - hiwo2jeqop.eu.cc
-  - hmla2v.kl2pop1.eu.cc
-  - jkolaak239.eu.cc
-  - jobi.eu.cc
-  - jurik24.eu.cc
-  - jvfyi7bve.eu.cc
-  - katal24pl.eu.cc
-  - kiril2026pl.eu.cc
-  - klima224.eu.cc
-  - klimpost24pl.eu.cc
-  - klipa24pl.eu.cc
-  - klipsa73.eu.cc
-  - klizpd24pl.eu.cc
-  - klopka24.eu.cc
-  - kopka24pl.eu.cc
-  - lootopia.eu.cc
-  - lorlap2321.eu.cc
-  - nhh4sua.eu.cc
-  - niuy6fdhjw.eu.cc
-  - ojcg5dfr.eu.cc
-  - olx.chsoy10.eu.cc
-  - olx.fldspfskpo.eu.cc
-  - olx.gsdhsdfher.eu.cc
-  - olx.hsheyrre3ys.eu.cc
-  - olx.nowe-27-10-26.eu.cc
-  - olx.payflow-fast-poland.eu.cc
-  - olx.payflow-poland5.eu.cc
-  - olx.paypay-pl1.eu.cc
-  - olx.paypay-pl3.eu.cc
-  - olx.poland-paybridge1.eu.cc
-  - olx.poland-paycore.eu.cc
-  - olx.polska-shop.eu.cc
-  - olx.sowppqi1.eu.cc
-  - olx.tfgewtgw.eu.cc
-  - os16novayy.eu.cc
-  - os21ovvaf.eu.cc
-  - os22novauu.eu.cc
-  - os29novayq.eu.cc
-  - os2n0ovay.eu.cc
-  - os31novai.eu.cc
-  - os31novas.eu.cc
-  - os31novvay.eu.cc
-  - os7nnovatt.eu.cc
-  - osb14ovah.eu.cc
-  - osn15ovaad.eu.cc
-  - osn18ovaei.eu.cc
-  - osn19ovauu.eu.cc
-  - osn1novaq.eu.cc
-  - osn23ovaiui.eu.cc
-  - osn24ovadd.eu.cc
-  - osn27ovaju.eu.cc
-  - osn32jova.eu.cc
-  - osn6ovauh.eu.cc
-  - osnn10ovae.eu.cc
-  - osnov34ovau.eu.cc
-  - osnov34ovay.eu.cc
-  - osnov6aqj.eu.cc
-  - ossn3ova3.eu.cc
-  - ossn8ovaii.eu.cc
-  - paczka24pl.eu.cc
-  - palwokl.eu.cc
-  - paskapol24pl.eu.cc
-  - payflow-poland.eu.cc
-  - paypay-pl.eu.cc
-  - payu-nitro2.eu.cc
-  - payu-nitro5.eu.cc
-  - payu-nitro7.eu.cc
-  - pl-gov.eu.cc
-  - pl-paymoney1.eu.cc
-  - pl-paymoney3.eu.cc
-  - pl2.plsource.eu.cc
-  - pl24paczka.eu.cc
-  - pliqkl24pl.eu.cc
-  - poczta-polska.paypay-pl1.eu.cc
-  - poczta-polska.payu-nitro6.eu.cc
-  - poczta.gkloyy0.eu.cc
-  - poczta.lfodjfi1.eu.cc
-  - poczta.nowe-23-10-26.eu.cc
-  - poczta.polska-polsk231.eu.cc
-  - poczta.polska-shop.eu.cc
-  - poczta2pa.eu.cc
-  - poland-payhub1.eu.cc
-  - poland-payhub2.eu.cc
-  - poland-payhub3.eu.cc
-  - poland-payhub5.eu.cc
-  - poland-payhub8.eu.cc
-  - poland-payhub9.eu.cc
-  - pollaksowoo24pl.eu.cc
-  - pollska221.eu.cc
-  - polska42001.eu.cc
-  - polskaserwis2.eu.cc
-  - pos24pl.eu.cc
-  - posmar22pl.eu.cc
-  - post24pl.eu.cc
-  - postak24pl.eu.cc
-  - postapl24.eu.cc
-  - postt24ppl.eu.cc
-  - posylka24pl.eu.cc
-  - pplpost24.eu.cc
-  - pposta24pll.eu.cc
-  - prism24pl.eu.cc
-  - rowjoajw42.eu.cc
-  - ryjbui21mw.eu.cc
-  - sawh.eu.cc
-  - sedkap92.eu.cc
-  - sel24pa.eu.cc
-  - skdijdo10.eu.cc
-  - statics.dajiba.eu.cc
-  - tes24lpa.eu.cc
-  - theaterafisha.eu.cc
-  - uajsbeioyfvb.eu.cc
-  - ugby1uh.eu.cc
-  - vaatimeq.eu.cc
-  - vashhwla.eu.cc
-  - veroakd.eu.cc
-  - warsawtb.eu.cc
-  - zaladowano24pl.eu.cc
-  - zaladujpaczke24.eu.cc
-  - zuyovp.cesdasport.eu.cc
 
 [eu.serissa-patrimoine.fr] (1 removed)
   - load.eu.serissa-patrimoine.fr
@@ -9211,9 +9044,6 @@
 
 [fa79b54337.com] (1 removed)
   - 02b38ee0a0.fa79b54337.com
-
-[fairybroadacceptance.com] (1 removed)
-  - www.fairybroadacceptance.com
 
 [fascparbate.com] (1 removed)
   - nv.fascparbate.com
@@ -9927,6 +9757,9 @@
   - partnerssl.googleadservices.com
   - privacysandbox.googleadservices.com
 
+[googlie.vip] (1 removed)
+  - analytics.googlie.vip
+
 [goonyzingara.com] (1 removed)
   - af.goonyzingara.com
 
@@ -10358,9 +10191,6 @@
 [hartnessintl.com] (2 removed)
   - go.hartnessintl.com
   - www.hartnessintl.com
-
-[hashing.win] (1 removed)
-  - www.hashing.win
 
 [hashvault.pro] (1 removed)
   - pool.hashvault.pro
@@ -11127,6 +10957,9 @@
 
 [ledger-live-web.io] (1 removed)
   - app.ledger-live-web.io
+
+[lessoncomputer.mu] (1 removed)
+  - tracking.lessoncomputer.mu
 
 [levit8mzhwt4yk9nbwz1bfbw8h55exl.cyou] (1 removed)
   - k5.levit8mzhwt4yk9nbwz1bfbw8h55exl.cyou
@@ -12459,7 +12292,7 @@
   - api.omnilocal.ai
   - static.omnilocal.ai
 
-[omtrdc.net] (5814 removed)
+[omtrdc.net] (5809 removed)
   - 1005freshradio.ca.ssl.sc.omtrdc.net
   - 1011bigfm.com.ssl.sc.omtrdc.net
   - 1019rock.ca.ssl.sc.omtrdc.net
@@ -12595,6 +12428,7 @@
   - adhdactionguide.com.ssl.d1.sc.omtrdc.net
   - adhduniversity.com.ssl.d1.sc.omtrdc.net
   - adidas.d3.sc.omtrdc.net
+  - adityabirlafashionandretail.sc.omtrdc.net
   - adldigital.tt.omtrdc.net
   - adobe.com.d1.sc.omtrdc.net
   - adobe.com.ssl.sc.omtrdc.net
@@ -12629,7 +12463,6 @@
   - aetnamedicare.com.ssl.sc.omtrdc.net
   - aetnaresource.com.ssl.sc.omtrdc.net
   - aetnaseniorproducts.com.ssl.sc.omtrdc.net
-  - aetv.tt.omtrdc.net
   - afco.com.sc.omtrdc.net
   - afcom.com.ssl.sc.omtrdc.net
   - affarsvarlden.se.ssl.sc.omtrdc.net
@@ -12838,7 +12671,6 @@
   - arhealthwellness.com.ssl.sc.omtrdc.net
   - arkansastotalcare.com.sc.omtrdc.net
   - arkansastotalcare.com.ssl.sc.omtrdc.net
-  - arm.tt.omtrdc.net
   - armadaskis.com.ssl.sc.omtrdc.net
   - armstrongceilings.com.sc.omtrdc.net
   - armstrongceilings.com.ssl.sc.omtrdc.net
@@ -13243,7 +13075,6 @@
   - bootsuk.tt.omtrdc.net
   - boozallen.com.sc.omtrdc.net
   - boozallen.com.ssl.sc.omtrdc.net
-  - boozallenhamilton.tt.omtrdc.net
   - boq.com.au.ssl.sc.omtrdc.net
   - boscovs.com.sc.omtrdc.net
   - boscovs.com.ssl.sc.omtrdc.net
@@ -13489,7 +13320,6 @@
   - celticarehealthplan.com.ssl.sc.omtrdc.net
   - cendantchg.sc.omtrdc.net
   - cenpaticointegratedcareaz.com.ssl.sc.omtrdc.net
-  - centene.sc.omtrdc.net
   - centex.com.ssl.sc.omtrdc.net
   - centricaplc.tt.omtrdc.net
   - centurion.sc.omtrdc.net
@@ -14121,6 +13951,7 @@
   - dufryinternationalag.tt.omtrdc.net
   - duluthtrading.com.ssl.d2.sc.omtrdc.net
   - duluthtrading.tt.omtrdc.net
+  - dumontnet.d3.sc.omtrdc.net
   - dvag.sc.omtrdc.net
   - dvag.tt.omtrdc.net
   - dyson.com.sc.omtrdc.net
@@ -14786,6 +14617,7 @@
   - grundfos.com.ssl.sc.omtrdc.net
   - grundfosrt.sc.omtrdc.net
   - grupobbvaperu.tt.omtrdc.net
+  - grupomonge.tt.omtrdc.net
   - gruposantander.sc.omtrdc.net
   - gsbank.com.ssl.sc.omtrdc.net
   - gsdm.tt.omtrdc.net
@@ -15129,7 +14961,6 @@
   - inoncology.com.ssl.sc.omtrdc.net
   - insideedition.com.ssl.sc.omtrdc.net
   - insidevoa.com.sc.omtrdc.net
-  - insiel.d3.sc.omtrdc.net
   - insight.com.sc.omtrdc.net
   - insight.com.ssl.sc.omtrdc.net
   - insight.omtrdc.net
@@ -15336,7 +15167,6 @@
   - kbclease.lu.ssl.sc.omtrdc.net
   - kbdesignlondon.com.ssl.sc.omtrdc.net
   - kching.be.ssl.sc.omtrdc.net
-  - kdc.sc.omtrdc.net
   - kddi.com.sc.omtrdc.net
   - kddi.com.ssl.sc.omtrdc.net
   - ke.ssl.sc.omtrdc.net
@@ -15566,7 +15396,6 @@
   - livingspaces.sc.omtrdc.net
   - livingstondaily.com.ssl.sc.omtrdc.net
   - lloydslistintelligence.com.ssl.sc.omtrdc.net
-  - lmisharedservicesltd.tt.omtrdc.net
   - lnkd.tt.omtrdc.net
   - local183cu.ca.ssl.sc.omtrdc.net
   - localdigitalkit.com.ssl.sc.omtrdc.net
@@ -15649,6 +15478,7 @@
   - mamypoko.com.ssl.sc.omtrdc.net
   - manager-lounge.de.ssl.sc.omtrdc.net
   - manager-magazin.de.ssl.sc.omtrdc.net
+  - mandarinorientalmgt.tt.omtrdc.net
   - mandg.com.sc.omtrdc.net
   - mandg.com.ssl.sc.omtrdc.net
   - manheim.com.d1.sc.omtrdc.net
@@ -16981,6 +16811,7 @@
   - se.ssl.d3.sc.omtrdc.net
   - seabourn.com.sc.omtrdc.net
   - seabourn.com.ssl.sc.omtrdc.net
+  - seagate.tt.omtrdc.net
   - searchautoparts.com.ssl.sc.omtrdc.net
   - searchdiscovery.com.ssl.sc.omtrdc.net
   - sears.com.d1.sc.omtrdc.net
@@ -17091,7 +16922,6 @@
   - siemens.sc.omtrdc.net
   - signaliduna.tt.omtrdc.net
   - signify.com.sc.omtrdc.net
-  - siliconlabs.tt.omtrdc.net
   - silverdollarcity.com.sc.omtrdc.net
   - silverdollarcity.com.ssl.sc.omtrdc.net
   - silversea.com.sc.omtrdc.net
@@ -17178,7 +17008,6 @@
   - snow.com.ssl.d2.sc.omtrdc.net
   - snowandrock.com.ssl.sc.omtrdc.net
   - snsbank.sc.omtrdc.net
-  - snsbank.tt.omtrdc.net
   - sofina.com.sc.omtrdc.net
   - sofina.com.ssl.sc.omtrdc.net
   - softcrylic.com.ssl.sc.omtrdc.net
@@ -17993,7 +17822,6 @@
   - vodafoneitaly.tt.omtrdc.net
   - vodafoneqa.sc.omtrdc.net
   - vodafoneqa.tt.omtrdc.net
-  - vodafoneromania.tt.omtrdc.net
   - vodafonetr.sc.omtrdc.net
   - vodafoneturkey.tt.omtrdc.net
   - vodafoneuk.tt.omtrdc.net
@@ -18397,6 +18225,9 @@
   - clk.ourdream.ai
   - core.ourdream.ai
 
+[ourfuckbook.com] (1 removed)
+  - www.ourfuckbook.com
+
 [outonixan.com] (1 removed)
   - www.outonixan.com
 
@@ -18482,7 +18313,7 @@
   - cas.avalon.perfdrive.com
   - cdn.perfdrive.com
 
-[perimeterx.net] (116 removed)
+[perimeterx.net] (117 removed)
   - collector-a.perimeterx.net
   - collector-dl82i3ui.perimeterx.net
   - collector-global-http-lb-dsr-poc.perimeterx.net
@@ -18505,6 +18336,7 @@
   - collector-px4hls1l20.perimeterx.net
   - collector-px5abl7z6x.perimeterx.net
   - collector-px5cg3t23p.perimeterx.net
+  - collector-px5qp3g3g3.perimeterx.net
   - collector-px68u10iqr.perimeterx.net
   - collector-px6k5vcsug.perimeterx.net
   - collector-px7i76o2z5.perimeterx.net
@@ -20698,6 +20530,9 @@
   - gray-dyane-31.tiiny.site
   - miginvestgr.tiiny.site
 
+[tinnong.xyz] (1 removed)
+  - www.tinnong.xyz
+
 [tivan.naver.com] (1 removed)
   - g.tivan.naver.com
 
@@ -20718,9 +20553,6 @@
 
 [tn4xfihlp3i8r89vmr8.cyou] (1 removed)
   - jtrn.tn4xfihlp3i8r89vmr8.cyou
-
-[toniesrabattde.com] (1 removed)
-  - www.toniesrabattde.com
 
 [top-banners.com] (1 removed)
   - www.top-banners.com
@@ -20965,6 +20797,9 @@
 
 [ucchari.com] (1 removed)
   - www.ucchari.com
+
+[ufinkln.com] (1 removed)
+  - look.ufinkln.com
 
 [ugnhc51np9pyhxzh3xjrf38.cyou] (1 removed)
   - eyvkuk3n6j737.ugnhc51np9pyhxzh3xjrf38.cyou
@@ -21328,9 +21163,6 @@
 
 [vroltizj8zwmr4.cyou] (1 removed)
   - i.vroltizj8zwmr4.cyou
-
-[vsemp.ru] (1 removed)
-  - www.vsemp.ru
 
 [vstats.net] (1 removed)
   - www.vstats.net
